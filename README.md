@@ -26,7 +26,7 @@ In English, Português and Italiano. Built phone-first for people with flour on 
 ## ✨ What's inside
 
 ### 📖 A recipe book that cooks with you
-- **42 vegetable recipes in three languages**, from *A Pequena Mesa Verde* / *The Little Green Table* / *La Piccola Tavola Verde*.
+- **43 vegetable recipes in three languages**, from *A Pequena Mesa Verde* / *The Little Green Table* / *La Piccola Tavola Verde*.
 - **Every time written in a step becomes a button.** "Cook 5–7 minutes" turns into a ⏱ **5–7 min** chip that starts a real timer, right where you're reading. It keeps running on the Timers tab, and rings even if you wander off to another page.
 - **Tick off ingredients and steps** as you go. Your place is remembered, so a sleeping phone or a reload doesn't lose it.
 - **An estimated time on every recipe**, from start to table, on the list and on the recipe page.
