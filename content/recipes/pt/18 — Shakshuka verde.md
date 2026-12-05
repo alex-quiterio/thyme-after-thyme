@@ -1,5 +1,7 @@
 # **Shakshuka verde**
 
+⏱ 35 min
+
 ## **Ingredientes**
 
   - 1 cebola

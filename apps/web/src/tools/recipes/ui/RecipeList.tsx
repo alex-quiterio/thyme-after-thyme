@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import type { RecipeBook, RecipeShelf } from "@recipes/application/recipeBook";
+import { formatMinutes } from "@recipes/domain/duration";
 import { useLocale, useMessages } from "@shared/useLocale";
 import { rememberListScroll } from "./listScroll";
 import { messages } from "./messages";
@@ -100,6 +101,7 @@ export function RecipeList({ book, shelf }: { book: RecipeBook; shelf: RecipeShe
                 {r.subtitle && <span className="index-card__sub">{r.subtitle}</span>}
                 <span className="index-card__meta">
                   {r.kind === "note" ? m.notes : m.recipe}
+                  {r.totalMinutes !== null && <> · {m.about(formatMinutes(r.totalMinutes))}</>}
                   {r.timerCount > 0 && <> · <span aria-hidden="true">⏱</span> {m.timers(r.timerCount)}</>}
                   {shelf.origin(r.id) === "imported" && <> · {m.yours}</>}
                 </span>

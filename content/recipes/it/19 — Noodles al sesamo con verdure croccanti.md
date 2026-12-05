@@ -1,5 +1,7 @@
 # Noodles al sesamo con verdure croccanti
 
+⏱ 20 min
+
 ## Ingredienti
 
   - 250 g di noodles

@@ -1,5 +1,7 @@
 # **Tosta de cebola caramelizada e cogumelos**
 
+⏱ 45 min
+
 ## **Ingredientes**
 
   - 2 cebolas

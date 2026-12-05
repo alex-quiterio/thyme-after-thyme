@@ -29,6 +29,7 @@ In English, Português and Italiano. Built phone-first for people with flour on 
 - **32 vegetable recipes in three languages**, from *A Pequena Mesa Verde* / *The Little Green Table* / *La Piccola Tavola Verde*.
 - **Every time written in a step becomes a button.** "Cook 5–7 minutes" turns into a ⏱ **5–7 min** chip that starts a real timer, right where you're reading. It keeps running on the Timers tab, and rings even if you wander off to another page.
 - **Tick off ingredients and steps** as you go. Your place is remembered, so a sleeping phone or a reload doesn't lose it.
+- **An estimated time on every recipe**, from start to table, on the list and on the recipe page.
 - **Search by name or ingredient** (accent-insensitive), filter to recipes with timers, jump straight to *Ingredients* or *Method*.
 - **Bring your own recipes**: import JSON or Markdown, remove what you don't want, restore the defaults any time.
 
@@ -137,6 +138,8 @@ Recipes live in `content/recipes/{pt,en,it}/`, one file per recipe per language,
 ```markdown
 # Tomato toast
 
+⏱ 10 min
+
 ## Ingredients
   - 2 slices sourdough
   - 2 ripe tomatoes
@@ -146,12 +149,12 @@ Toast the bread for 3 minutes.
 Crush the tomato on top.
 ```
 
-Each line under *Method* is a step, and "3 minutes" becomes a timer button.
+Each line under *Method* is a step, and "3 minutes" becomes a timer button. The `⏱ 10 min` line under the title is the estimated total time ("⏱ 1 h 15 min" for longer ones; `Time: 10 min` works too). It is optional.
 
-A recipe can also be a `.json` file (sections of `ingredients`, `steps` and `text`, in the order you write them, with optional explicit `timers` on a step). See [`content/recipe.example.json`](content/recipe.example.json) and [`content/recipe.schema.json`](content/recipe.schema.json); add `"$schema": "./recipe.schema.json"` for editor validation. Markdown and JSON can be mixed.
+A recipe can also be a `.json` file (sections of `ingredients`, `steps` and `text`, in the order you write them, with optional explicit `timers` on a step, and an optional `"time": "45 min"`). See [`content/recipe.example.json`](content/recipe.example.json) and [`content/recipe.schema.json`](content/recipe.schema.json); add `"$schema": "./recipe.schema.json"` for editor validation. Markdown and JSON can be mixed.
 
 - Files are validated at build time, with the exact place of any mistake.
-- `bun run recipes:check` fails if the languages differ in structure (sections, bullets, steps, timers), because step timers are matched by position.
+- `bun run recipes:check` fails if the languages differ in structure (total time, sections, bullets, steps, timers), because step timers are matched by position.
 - Times are recognised in Portuguese, English and Italian ("5–7 minutos", "2–3 hours", "30 secondi").
 - Set `RECIPES_DIR=/path/to/folder` (containing `pt/`, `en/`, `it/`) to read recipes from anywhere.
 </details>

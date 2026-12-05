@@ -1,5 +1,7 @@
 # Roasted cauliflower with tahini and lemon
 
+⏱ 45 min
+
 ## Ingredients
 
   - 1 cauliflower

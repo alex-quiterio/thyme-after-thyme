@@ -1,5 +1,7 @@
 # Crostata di noci
 
+⏱ 1 h 10 min
+
 ## Pasta
 
   - 150 g di margarina

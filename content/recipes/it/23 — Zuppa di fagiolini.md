@@ -1,5 +1,7 @@
 # Zuppa di fagiolini
 
+⏱ 1 h
+
 ## Metodo 1: Base tradizionale di verdure
 
 ### Ingredienti

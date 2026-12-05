@@ -1,6 +1,6 @@
 import { isScalable } from "@shared/ingredientLine";
 import { fold } from "@shared/text";
-import { findDurations, type Duration } from "./duration";
+import { findDurations, parseTotalMinutes, type Duration } from "./duration";
 
 export { fold };
 
@@ -17,6 +17,8 @@ export type Recipe = {
   number: number | null;
   title: string;
   subtitle: string | null;
+  /** Estimated time from start to table, in minutes: the "⏱ 45 min" line under the title. */
+  totalMinutes: number | null;
   sections: Section[];
   /** "recipe" has a method section; everything else is a "note" (intro, sauces, essays). */
   kind: "recipe" | "note";
@@ -40,6 +42,9 @@ const heading = (s: string) => plain(s).replace(/^[-\s]+/, "").trim();
 const METHOD = /^(metodo|preparacao|preparazione|procedimento|cozinhar|cottura|cook|method|preparation)/;
 const isMethodTitle = (title: string) => METHOD.test(fold(title.split(" · ").pop() ?? ""));
 
+// the estimated total time, before the first section: "⏱ 1 h 15 min" (or "Time: 45 min", "Tempo: 45 min")
+const TOTAL_TIME = /^(?:⏱\uFE0F?|(?:time|tempo)\s*:)\s*(.+)$/i;
+
 const nextIsBullet = (lines: string[], from: number) => {
   for (let i = from + 1; i < lines.length; i++) {
     if (lines[i]!.trim()) return /^\s*[-*]\s+/.test(lines[i]!);
@@ -57,6 +62,7 @@ export function parseRecipe(name: string, markdown: string): Recipe {
   let current: Section | null = null;
   let parent: string | null = null;
   let subtitle: string | null = null;
+  let totalMinutes: number | null = null;
   let sawTitle = false;
 
   const open = (raw: string, level: number) => {
@@ -88,6 +94,13 @@ export function parseRecipe(name: string, markdown: string): Recipe {
     if (h) {
       if (h[1]!.length === 1 && !sawTitle && sections.length === 0) sawTitle = true; // document title: the file name wins
       else open(heading(h[2]!), Math.max(h[1]!.length, 2));
+      return;
+    }
+
+    const time = sections.length === 0 && totalMinutes === null ? line.match(TOTAL_TIME) : null;
+    const minutes = time ? parseTotalMinutes(plain(time[1]!)) : null;
+    if (minutes !== null) {
+      totalMinutes = minutes;
       return;
     }
 
@@ -124,7 +137,7 @@ export function parseRecipe(name: string, markdown: string): Recipe {
     }
   });
 
-  return assemble({ name, number, title, subtitle, sections });
+  return assemble({ name, number, title, subtitle, totalMinutes, sections });
 }
 
 /** Builds the final recipe from parsed parts. Shared by the markdown and JSON readers. */
@@ -133,9 +146,10 @@ export function assemble(parts: {
   number: number | null;
   title: string;
   subtitle: string | null;
+  totalMinutes: number | null;
   sections: Section[];
 }): Recipe {
-  const { name, number, title, subtitle, sections } = parts;
+  const { name, number, title, subtitle, totalMinutes, sections } = parts;
   const blocks = sections.flatMap((s) => s.blocks);
   const bulletText = blocks.flatMap((b) => (b.kind === "bullets" ? b.items : []));
   // "Prep" sections hold instructions as bullets, not ingredients
@@ -148,6 +162,7 @@ export function assemble(parts: {
     number,
     title,
     subtitle,
+    totalMinutes,
     sections,
     kind: sections.some((s) => s.method) ? "recipe" : "note",
     ingredients,

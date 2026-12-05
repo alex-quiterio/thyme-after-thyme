@@ -1,5 +1,7 @@
 # **Batatas crocantes com alho, ervas e vinagre**
 
+⏱ 1 h 10 min
+
 ## **Ingredientes**
 
   - 1 kg de batatinhas

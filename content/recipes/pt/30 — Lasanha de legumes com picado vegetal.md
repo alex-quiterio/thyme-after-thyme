@@ -1,5 +1,7 @@
 # **Lasanha de legumes com picado vegetal**
 
+⏱ 2 h
+
 ## **Ragù**
 
   - 2 c. de sopa de azeite

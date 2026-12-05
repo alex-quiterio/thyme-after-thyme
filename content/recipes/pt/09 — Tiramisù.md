@@ -1,5 +1,7 @@
 # **Tiramisù**
 
+⏱ 3 h
+
 ## **Ingredientes**
 
   - 3 ovos inteiros

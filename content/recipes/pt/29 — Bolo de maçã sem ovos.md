@@ -1,5 +1,7 @@
 # Bolo de maçã sem ovos
 
+⏱ 1 h 25 min
+
 ## Ingredientes
 
   - 3 maçãs pequenas ou 2 grandes

@@ -1,5 +1,7 @@
 # Tiramisù
 
+⏱ 3 h
+
 ## Ingredients
 
   - 3 whole eggs

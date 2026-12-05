@@ -1,5 +1,7 @@
 # Vegetable lasagne with plant-based mince
 
+⏱ 2 h
+
 ## Ragù
 
   - 2 tbsp olive oil

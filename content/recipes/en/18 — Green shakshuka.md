@@ -1,5 +1,7 @@
 # Green shakshuka
 
+⏱ 35 min
+
 ## Ingredients
 
   - 1 onion

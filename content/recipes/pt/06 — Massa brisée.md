@@ -1,5 +1,7 @@
 # **Massa brisée**
 
+⏱ 45 min
+
 ## **Ingredientes**
 
   - 250 g de farinha sem fermento

@@ -1,5 +1,7 @@
 # Salame di cioccolato
 
+⏱ 2 h 15 min
+
 ## Ingredienti
 
   - 1 scatola di Oro Saiwa (250 g)

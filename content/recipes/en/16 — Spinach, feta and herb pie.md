@@ -1,5 +1,7 @@
 # Spinach, feta and herb pie
 
+⏱ 1 h 15 min
+
 ## Ingredients
 
   - 500 g spinach

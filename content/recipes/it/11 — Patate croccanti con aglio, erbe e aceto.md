@@ -1,5 +1,7 @@
 # Patate croccanti con aglio, erbe e aceto
 
+⏱ 1 h 10 min
+
 ## Ingredienti
 
   - 1 kg di patatine novelle

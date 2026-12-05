@@ -1,10 +1,10 @@
-import { findDurations, type Duration } from "./duration";
+import { findDurations, parseTotalMinutes, type Duration } from "./duration";
 import { assemble, plain, type Block, type Recipe, type Section } from "./recipe";
 
 /**
  * A recipe as a JSON file. Sections list their parts in the order the author writes the keys:
  *
- *   { "title": "Tarte de amêndoa", "subtitle": "Serve 6", "number": 7,
+ *   { "title": "Tarte de amêndoa", "subtitle": "Serve 6", "number": 7, "time": "45 min",
  *     "sections": [
  *       { "title": "Ingredientes", "ingredients": ["3 ovos", "200 g de açúcar"] },
  *       { "title": "Método", "steps": [
@@ -17,9 +17,9 @@ import { assemble, plain, type Block, type Recipe, type Section } from "./recipe
 export type JsonTimer = { hours?: number; minutes?: number; seconds?: number; label?: string };
 export type JsonStep = string | { text: string; timers?: JsonTimer[] };
 export type JsonSection = { title?: string; ingredients?: string[]; steps?: JsonStep[]; text?: string | string[] };
-export type JsonRecipe = { number?: number; title: string; subtitle?: string; sections: JsonSection[] };
+export type JsonRecipe = { number?: number; title: string; subtitle?: string; time?: string; sections: JsonSection[] };
 
-const RECIPE_KEYS = ["number", "title", "subtitle", "sections", "$schema"];
+const RECIPE_KEYS = ["number", "title", "subtitle", "time", "sections", "$schema"];
 const SECTION_KEYS = ["title", "ingredients", "steps", "text"];
 const STEP_KEYS = ["text", "timers"];
 const TIMER_KEYS = ["hours", "minutes", "seconds", "label"];
@@ -46,6 +46,8 @@ export function parseRecipeJson(name: string, data: unknown): Recipe {
   if (typeof data.title !== "string" || !data.title.trim()) fail("title", "is required (a non-empty string)");
   if (data.number !== undefined && !(Number.isInteger(data.number) && (data.number as number) >= 0)) fail("number", "must be a whole number");
   if (data.subtitle !== undefined && typeof data.subtitle !== "string") fail("subtitle", "must be a string");
+  const totalMinutes = typeof data.time === "string" ? parseTotalMinutes(data.time) : null;
+  if (data.time !== undefined && totalMinutes === null) fail("time", "must be a time like \"45 min\" or \"1 h 15 min\"");
   if (!Array.isArray(data.sections) || data.sections.length === 0) fail("sections", "must be a non-empty list");
 
   const named = name.match(/^(\d+)\s*[—–-]/);
@@ -98,6 +100,7 @@ export function parseRecipeJson(name: string, data: unknown): Recipe {
     number,
     title: (data.title as string).trim(),
     subtitle: typeof data.subtitle === "string" && data.subtitle.trim() ? data.subtitle.trim() : null,
+    totalMinutes,
     sections,
   });
 }

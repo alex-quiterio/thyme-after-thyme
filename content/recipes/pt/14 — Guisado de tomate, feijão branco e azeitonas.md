@@ -1,5 +1,7 @@
 # **Guisado de tomate, feijão branco e azeitonas**
 
+⏱ 45 min
+
 ## **Ingredientes**
 
   - 2 c. de sopa de azeite

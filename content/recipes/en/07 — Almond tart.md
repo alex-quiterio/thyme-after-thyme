@@ -1,5 +1,7 @@
 # Almond tart
 
+⏱ 45 min
+
 ## Ingredients
 
   - 3 eggs

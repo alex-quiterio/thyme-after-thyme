@@ -2,6 +2,8 @@
 
 *Per 8–10 scones*
 
+⏱ 35 min
+
 ## Ingredienti secchi
 
   - 2 tazze (circa 250 g) di farina

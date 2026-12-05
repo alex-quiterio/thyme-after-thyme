@@ -1,5 +1,7 @@
 # Rotolo di crêpes con funghi ed erbe
 
+⏱ 1 h 15 min
+
 ## Pastella per le crêpes
 
   - 1,5 tazze di farina

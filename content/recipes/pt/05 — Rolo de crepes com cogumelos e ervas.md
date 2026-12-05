@@ -1,5 +1,7 @@
 # **Rolo de crepes com cogumelos e ervas**
 
+⏱ 1 h 15 min
+
 ## **Massa dos crepes**
 
   - 1,5 chávenas de farinha

@@ -1,5 +1,7 @@
 # Pâte brisée
 
+⏱ 45 min
+
 ## Ingredients
 
   - 250 g plain flour

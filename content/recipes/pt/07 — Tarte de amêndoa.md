@@ -1,5 +1,7 @@
 # **Tarte de amêndoa**
 
+⏱ 45 min
+
 ## **Ingredientes**
 
   - 3 ovos

@@ -1,5 +1,7 @@
 # **Legumes assados com limão**
 
+⏱ 50 min
+
 ## **Ingredientes**
 
   - 1 courgette

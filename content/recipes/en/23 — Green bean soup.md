@@ -1,5 +1,7 @@
 # Green bean soup
 
+⏱ 1 h
+
 ## Method 1: Traditional vegetable base
 
 ### Ingredients

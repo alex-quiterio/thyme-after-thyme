@@ -2,6 +2,8 @@
 
 *Uma versão vegetariana do bacalhau à brás, feita com alho-francês, batata, cebola e ovo. Serve 3–4.*
 
+⏱ 35 min
+
 ## **Ingredientes**
 
   - 1 pacote grande de batata palha

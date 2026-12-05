@@ -2,6 +2,8 @@
 
 *Para 8–10 scones*
 
+⏱ 35 min
+
 ## Ingredientes secos
 
   - 2 chávenas (cerca de 250 g) de farinha

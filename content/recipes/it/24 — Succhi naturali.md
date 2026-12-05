@@ -1,3 +1,5 @@
+⏱ 10 min
+
 **Succo giallo**
 
   - 1 piccola foglia di cavolo (senza gambo)

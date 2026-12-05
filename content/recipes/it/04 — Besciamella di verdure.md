@@ -1,5 +1,7 @@
 # Besciamella di verdure
 
+⏱ 20 min
+
 ## Ingredienti
 
   - 1 litro di latte o bevanda vegetale non zuccherata

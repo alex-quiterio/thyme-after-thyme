@@ -1,5 +1,7 @@
 # Crispy potatoes with garlic, herbs and vinegar
 
+⏱ 1 h 10 min
+
 ## Ingredients
 
   - 1 kg baby potatoes

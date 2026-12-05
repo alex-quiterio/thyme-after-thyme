@@ -6,7 +6,7 @@ import { dirname, resolve } from "node:path";
 import { parseDocument } from "../apps/web/src/tools/recipes/domain/recipeDocument";
 import { parseRecipeJson, type JsonSection, type JsonStep, type JsonTimer } from "../apps/web/src/tools/recipes/domain/recipeJson";
 import type { Recipe } from "../apps/web/src/tools/recipes/domain/recipe";
-import type { Duration } from "../apps/web/src/tools/recipes/domain/duration";
+import { formatMinutes, type Duration } from "../apps/web/src/tools/recipes/domain/duration";
 import { languages, readLanguage } from "./recipe-files";
 
 const out = resolve(process.cwd(), process.argv[2] ?? "recipes-export.json");
@@ -42,7 +42,13 @@ function toJsonRecipe(recipe: Recipe) {
     }
     flush();
   }
-  return { number: recipe.number, title: recipe.title, ...(recipe.subtitle ? { subtitle: recipe.subtitle } : {}), sections };
+  return {
+    number: recipe.number,
+    title: recipe.title,
+    ...(recipe.subtitle ? { subtitle: recipe.subtitle } : {}),
+    ...(recipe.totalMinutes !== null ? { time: formatMinutes(recipe.totalMinutes) } : {}),
+    sections,
+  };
 }
 
 const bundle: Record<string, unknown> = {};
@@ -59,6 +65,7 @@ for (const lang of await languages()) {
     const back = parseRecipeJson(`${String(json.number).padStart(2, "0")} — ${json.title}`, json);
     const kinds = (r: Recipe) => r.sections.flatMap((s) => s.blocks.map((b) => b.kind)).join();
     if (kinds(back) !== kinds(original)) throw new Error(`${lang}/${original.id}: structure changed in export`);
+    if (back.totalMinutes !== original.totalMinutes) throw new Error(`${lang}/${original.id}: total time changed in export`);
     if (back.timerCount !== original.timerCount) throw new Error(`${lang}/${original.id}: timers differ (${back.timerCount} vs ${original.timerCount})`);
     timers += back.timerCount;
   });

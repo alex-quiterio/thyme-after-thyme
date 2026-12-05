@@ -2,6 +2,8 @@
 
 *A vegetarian version of bacalhau à brás, made with leek, potato, onion and egg. Serves 3–4.*
 
+⏱ 35 min
+
 ## Ingredients
 
   - 1 large packet of potato sticks (straw fries)

@@ -1,5 +1,7 @@
 # **Noodles de sésamo com legumes crocantes**
 
+⏱ 20 min
+
 ## **Ingredientes**
 
   - 250 g de noodles

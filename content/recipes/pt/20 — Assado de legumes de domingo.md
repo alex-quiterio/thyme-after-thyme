@@ -2,6 +2,8 @@
 
 *Isto é menos uma receita e mais um ritual.*
 
+⏱ 1 h 15 min
+
 ## **Escolha**
 
   - batatas

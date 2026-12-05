@@ -2,6 +2,8 @@
 
 *Serve 3–4*
 
+⏱ 30 min
+
 ## **Ingredientes**
 
   - 300 g de arroz

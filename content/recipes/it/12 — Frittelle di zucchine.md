@@ -1,5 +1,7 @@
 # Frittelle di zucchine
 
+⏱ 35 min
+
 ## Ingredienti
 
   - 2 zucchine

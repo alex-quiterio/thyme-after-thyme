@@ -2,6 +2,8 @@
 
 *Più che una ricetta, è un rituale.*
 
+⏱ 1 h 15 min
+
 ## Scegli
 
   - patate

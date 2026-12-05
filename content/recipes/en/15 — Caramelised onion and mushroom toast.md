@@ -1,5 +1,7 @@
 # Caramelised onion and mushroom toast
 
+⏱ 45 min
+
 ## Ingredients
 
   - 2 onions

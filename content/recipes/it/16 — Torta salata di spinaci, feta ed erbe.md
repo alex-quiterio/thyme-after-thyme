@@ -1,5 +1,7 @@
 # Torta salata di spinaci, feta ed erbe
 
+⏱ 1 h 15 min
+
 ## Ingredienti
 
   - 500 g di spinaci

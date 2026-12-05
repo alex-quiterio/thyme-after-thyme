@@ -1,5 +1,7 @@
 # **Beringela fumada com grão-de-bico**
 
+⏱ 50 min
+
 ## **Ingredientes**
 
   - 2 beringelas

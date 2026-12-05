@@ -1,5 +1,7 @@
 # Egg-free apple cake
 
+⏱ 1 h 25 min
+
 ## Ingredients
 
   - 3 small apples or 2 large

@@ -1,5 +1,7 @@
 # **Empada de espinafres, feta e ervas**
 
+⏱ 1 h 15 min
+
 ## **Ingredientes**
 
   - 500 g de espinafres

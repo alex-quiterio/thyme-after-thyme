@@ -1,5 +1,7 @@
 # **Sopa de Feijão Verde**
 
+⏱ 1 h
+
 ## **Método 1: Base Tradicional de Legumes**
 
 ### **Ingredientes**

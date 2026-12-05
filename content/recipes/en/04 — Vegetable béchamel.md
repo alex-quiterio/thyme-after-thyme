@@ -1,5 +1,7 @@
 # Vegetable béchamel
 
+⏱ 20 min
+
 ## Ingredients
 
   - 1 litre milk or unsweetened plant-based drink

@@ -1,5 +1,7 @@
 # Shakshuka verde
 
+⏱ 35 min
+
 ## Ingredienti
 
   - 1 cipolla

@@ -1,5 +1,7 @@
 # Tiramisù
 
+⏱ 3 h
+
 ## Ingredienti
 
   - 3 uova intere

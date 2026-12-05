@@ -1,5 +1,7 @@
 # Bean burgers
 
+⏱ 1 h
+
 ## Ingredients
 
   - 400 g cooked red kidney beans or black beans, drained

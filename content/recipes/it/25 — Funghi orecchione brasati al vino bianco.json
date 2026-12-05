@@ -2,6 +2,7 @@
   "$schema": "../../recipe.schema.json",
   "number": 25,
   "title": "Funghi orecchione brasati al vino bianco",
+  "time": "20 min",
   "sections": [
     {
       "text": [

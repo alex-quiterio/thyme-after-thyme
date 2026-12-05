@@ -1,5 +1,7 @@
 # Bruschetta di cipolle caramellate e funghi
 
+⏱ 45 min
+
 ## Ingredienti
 
   - 2 cipolle

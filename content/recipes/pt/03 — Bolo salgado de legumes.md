@@ -1,5 +1,7 @@
 # **Bolo salgado de legumes**
 
+⏱ 1 h 20 min
+
 ## **Base**
 
   - 200 g de farinha branca

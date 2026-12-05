@@ -1,5 +1,7 @@
 # Sesame noodles with crunchy vegetables
 
+⏱ 20 min
+
 ## Ingredients
 
   - 250 g noodles

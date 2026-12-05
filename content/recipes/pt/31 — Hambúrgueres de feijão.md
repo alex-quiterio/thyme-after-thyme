@@ -1,5 +1,7 @@
 # **Hambúrgueres de feijão**
 
+⏱ 1 h
+
 ## **Ingredientes**
 
   - 400 g de feijão encarnado ou feijão preto cozido, escorrido

@@ -1,5 +1,7 @@
 # **Pataniscas de courgette**
 
+⏱ 35 min
+
 ## **Ingredientes**
 
   - 2 courgettes

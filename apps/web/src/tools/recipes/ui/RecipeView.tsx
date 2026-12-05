@@ -3,6 +3,7 @@ import { ScaleIcon } from "@shared/icons";
 import { useStoredState } from "@shared/useStoredState";
 import { useWakeLock } from "@shared/useWakeLock";
 import type { RecipeBook, RecipeShelf } from "@recipes/application/recipeBook";
+import { formatMinutes } from "@recipes/domain/duration";
 import type { Recipe } from "@recipes/domain/recipe";
 import { useMessages } from "@shared/useLocale";
 import { Inline } from "./Inline";
@@ -37,6 +38,7 @@ export function RecipeView({ book, shelf, recipe }: { book: RecipeBook; shelf: R
           {recipe.number !== null && <p className="page__number">{m.number} {String(recipe.number).padStart(2, "0")}</p>}
           <h2 className="page__title">{recipe.title}</h2>
           {recipe.subtitle && <p className="page__subtitle">{recipe.subtitle}</p>}
+          {recipe.totalMinutes !== null && <p className="page__time">{m.totalTime(formatMinutes(recipe.totalMinutes))}</p>}
           {recipe.timerCount > 0 && (
             <p className="page__hint">{m.hint}</p>
           )}

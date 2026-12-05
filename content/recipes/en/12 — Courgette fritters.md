@@ -1,5 +1,7 @@
 # Courgette fritters
 
+⏱ 35 min
+
 ## Ingredients
 
   - 2 courgettes

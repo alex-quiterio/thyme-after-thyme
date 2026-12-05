@@ -1,5 +1,7 @@
 # Lasagne di verdure con macinato vegetale
 
+⏱ 2 h
+
 ## Ragù
 
   - 2 cucchiai di olio d'oliva

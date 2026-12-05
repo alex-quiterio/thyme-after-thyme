@@ -21,6 +21,12 @@ const json = {
   ],
 };
 
+test("estimated total time", () => {
+  expect(parseRecipeJson("07 — Tarte", json).totalMinutes).toBeNull();
+  expect(parseRecipeJson("07 — Tarte", { ...json, time: "1 h 15 min" }).totalMinutes).toBe(75);
+  expect(() => parseRecipeJson("07 — Tarte", { ...json, time: "a while" })).toThrow(/time must be a time like/);
+});
+
 describe("JSON recipes", () => {
   const r = parseRecipeJson("07 — Tarte de amêndoa", json);
 

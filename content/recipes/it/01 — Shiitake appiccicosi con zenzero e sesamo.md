@@ -2,6 +2,8 @@
 
 *Per 3–4 persone*
 
+⏱ 30 min
+
 ## Ingredienti
 
   - 300 g di riso

@@ -1,5 +1,7 @@
 # Melanzane affumicate con ceci
 
+⏱ 50 min
+
 ## Ingredienti
 
   - 2 melanzane

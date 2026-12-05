@@ -1,5 +1,7 @@
 # Stufato di pomodoro, fagioli bianchi e olive
 
+⏱ 45 min
+
 ## Ingredienti
 
   - 2 cucchiai di olio d'oliva

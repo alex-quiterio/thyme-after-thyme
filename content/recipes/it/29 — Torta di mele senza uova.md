@@ -1,5 +1,7 @@
 # Torta di mele senza uova
 
+⏱ 1 h 25 min
+
 ## Ingredienti
 
   - 3 mele piccole oppure 2 grandi

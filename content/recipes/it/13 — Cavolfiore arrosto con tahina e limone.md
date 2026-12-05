@@ -1,5 +1,7 @@
 # Cavolfiore arrosto con tahina e limone
 
+⏱ 45 min
+
 ## Ingredienti
 
   - 1 cavolfiore

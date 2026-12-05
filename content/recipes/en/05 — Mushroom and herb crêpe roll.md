@@ -1,5 +1,7 @@
 # Mushroom and herb crêpe roll
 
+⏱ 1 h 15 min
+
 ## Crêpe batter
 
   - 1.5 cups flour

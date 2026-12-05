@@ -1,5 +1,7 @@
 # Salame de chocolate
 
+⏱ 2 h 15 min
+
 ## Ingredientes
 
   - 1 pacote de bolachas Oro Saiwa (250 g)

@@ -1,5 +1,7 @@
 # Crostata di mandorle
 
+⏱ 45 min
+
 ## Ingredienti
 
   - 3 uova

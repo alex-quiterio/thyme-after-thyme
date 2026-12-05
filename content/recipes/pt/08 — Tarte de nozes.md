@@ -1,5 +1,7 @@
 # **Tarte de nozes**
 
+⏱ 1 h 10 min
+
 ## **Massa**
 
   - 150 g de margarina

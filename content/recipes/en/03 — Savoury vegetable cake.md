@@ -1,5 +1,7 @@
 # Savoury vegetable cake
 
+⏱ 1 h 20 min
+
 ## Base
 
   - 200 g plain flour

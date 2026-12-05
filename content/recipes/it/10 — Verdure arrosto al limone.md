@@ -1,5 +1,7 @@
 # Verdure arrosto al limone
 
+⏱ 50 min
+
 ## Ingredienti
 
   - 1 zucchina

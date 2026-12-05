@@ -1,5 +1,5 @@
 import { describe, expect, test } from "bun:test";
-import { findDurations } from "./duration";
+import { findDurations, formatMinutes } from "./duration";
 import { matchesQuery, parseRecipe } from "./recipe";
 
 describe("findDurations", () => {
@@ -93,4 +93,28 @@ test("search matches accent-insensitively on all words", () => {
   expect(matchesQuery(r, "tarte acucar")).toBe(true);
   expect(matchesQuery(r, "tarte chocolate")).toBe(false);
   expect(matchesQuery(r, "")).toBe(true);
+});
+
+describe("estimated total time", () => {
+  const at = (header: string) => parseRecipe("07 — Tarte", `# Tarte\n\n${header}\n\n## Método\n\nLeve ao forno 25 minutos.\n`);
+
+  test("the ⏱ line under the title, in minutes", () => {
+    expect(at("⏱ 45 min").totalMinutes).toBe(45);
+    expect(at("*Serve 4*\n\n⏱ 1 h 15 min")).toMatchObject({ subtitle: "Serve 4", totalMinutes: 75 });
+    expect(at("Tempo: 2 horas").totalMinutes).toBe(120);
+  });
+
+  test("it is not a step, a timer or a section", () => {
+    const r = at("⏱ 45 min");
+    expect(r.sections.map((s) => s.title)).toEqual(["Método"]);
+    expect(r.timerCount).toBe(1);
+  });
+
+  test("optional", () => {
+    expect(parseRecipe("07 — Tarte", doc).totalMinutes).toBeNull();
+  });
+});
+
+test("formatMinutes", () => {
+  expect([20, 60, 75, 180].map(formatMinutes)).toEqual(["20 min", "1 h", "1 h 15 min", "3 h"]);
 });

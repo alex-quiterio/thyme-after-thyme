@@ -2,6 +2,8 @@
 
 *Makes 8–10*
 
+⏱ 35 min
+
 ## Dry ingredients
 
   - 2 cups (about 250 g) flour

@@ -1,5 +1,7 @@
 # Pasta brisée
 
+⏱ 45 min
+
 ## Ingredienti
 
   - 250 g di farina 00

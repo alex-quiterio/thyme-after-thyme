@@ -1,5 +1,7 @@
 # Walnut tart (baking-powder version)
 
+⏱ 1 h 10 min
+
 ## Pastry
 
   - 150 g margarine

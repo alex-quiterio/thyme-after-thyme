@@ -2,6 +2,8 @@
 
 *Una versione vegetariana del baccalà alla brás, fatta con porro, patate, cipolla e uova. Per 3–4 persone.*
 
+⏱ 35 min
+
 ## Ingredienti
 
   - 1 confezione grande di patatine a fiammifero

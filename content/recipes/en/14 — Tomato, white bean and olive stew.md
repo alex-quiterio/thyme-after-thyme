@@ -1,5 +1,7 @@
 # Tomato, white bean and olive stew
 
+⏱ 45 min
+
 ## Ingredients
 
   - 2 tbsp olive oil

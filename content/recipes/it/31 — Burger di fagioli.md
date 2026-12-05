@@ -1,5 +1,7 @@
 # Burger di fagioli
 
+⏱ 1 h
+
 ## Ingredienti
 
   - 400 g di fagioli rossi o fagioli neri cotti, scolati

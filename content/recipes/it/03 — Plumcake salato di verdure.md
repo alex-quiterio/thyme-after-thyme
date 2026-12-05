@@ -1,5 +1,7 @@
 # Plumcake salato di verdure
 
+⏱ 1 h 20 min
+
 ## Base
 
   - 200 g di farina 00

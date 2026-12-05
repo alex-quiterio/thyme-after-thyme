@@ -33,3 +33,16 @@ export function findDurations(text: string): Duration[] {
   }
   return found;
 }
+
+/** A recipe's estimated total time, written as "45 min" or "1 h 15 min": whole minutes, or null if there is no time in the text. */
+export function parseTotalMinutes(text: string): number | null {
+  const minutes = Math.round(findDurations(text).reduce((sum, d) => sum + d.ms, 0) / 60_000);
+  return minutes > 0 ? minutes : null;
+}
+
+/** 75 → "1 h 15 min". The abbreviations are the same in every language. */
+export function formatMinutes(total: number): string {
+  const h = Math.floor(total / 60);
+  const min = total % 60;
+  return [h > 0 && `${h} h`, (min > 0 || h === 0) && `${min} min`].filter(Boolean).join(" ");
+}

@@ -1,5 +1,7 @@
 # Lemon roasted vegetables
 
+⏱ 50 min
+
 ## Ingredients
 
   - 1 courgette

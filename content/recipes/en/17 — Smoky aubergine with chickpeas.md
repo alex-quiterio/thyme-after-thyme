@@ -1,5 +1,7 @@
 # Smoky aubergine with chickpeas
 
+⏱ 50 min
+
 ## Ingredients
 
   - 2 aubergines

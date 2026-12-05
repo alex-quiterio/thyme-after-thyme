@@ -1,5 +1,7 @@
 # **Couve-flor assada com tahine e limão**
 
+⏱ 45 min
+
 ## **Ingredientes**
 
   - 1 couve-flor

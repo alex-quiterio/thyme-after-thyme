@@ -2,6 +2,8 @@
 
 *This is less a recipe and more a ritual.*
 
+⏱ 1 h 15 min
+
 ## Choose
 
   - potatoes

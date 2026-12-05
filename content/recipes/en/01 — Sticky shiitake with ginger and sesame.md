@@ -2,6 +2,8 @@
 
 *Serves 3–4*
 
+⏱ 30 min
+
 ## Ingredients
 
   - 300 g rice
