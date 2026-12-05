@@ -19,10 +19,18 @@
   - sal
   - pimenta preta
 
+## **Béchamel**
+
+  - 1 litro de leite ou bebida vegetal sem açúcar
+  - 100 g de manteiga ou margarina
+  - 100 g de farinha
+  - sal
+  - noz-moscada acabada de ralar
+  - pimenta preta (opcional)
+
 ## **Para montar**
 
   - 250 g de placas de lasanha (das que não precisam de pré-cozedura)
-  - 1 litro de béchamel de legumes (ver Béchamel de legumes)
   - 100 g de queijo ralado ou alternativa vegetal
 
 ## **Método**
@@ -40,6 +48,14 @@ Envolva o concentrado de tomate, regue com o vinho e deixe borbulhar 2 minutos.
 Junte a polpa de tomate, os orégãos e o louro. Tempere com sal e pimenta. Deixe apurar em lume brando 20–25 minutos, até engrossar.
 
 Retire o louro e envolva os espinafres até murcharem.
+
+Para o béchamel, aqueça o leite.
+
+Derreta a manteiga noutro tacho. Junte a farinha aos poucos, mexendo sem parar. Deixe cozinhar 1–2 minutos sem alourar.
+
+Adicione o leite quente pouco a pouco, batendo continuamente.
+
+Depois de incorporado, mexa 5–10 minutos, até engrossar o suficiente para cobrir as costas de uma colher. Tempere com sal e noz-moscada.
 
 Aqueça o forno a 180 °C.
 

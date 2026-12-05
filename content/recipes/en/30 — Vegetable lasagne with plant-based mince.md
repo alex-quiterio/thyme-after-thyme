@@ -19,10 +19,18 @@
   - salt
   - black pepper
 
+## Béchamel
+
+  - 1 litre milk or unsweetened plant-based drink
+  - 100 g butter or margarine
+  - 100 g flour
+  - salt
+  - freshly grated nutmeg
+  - black pepper (optional)
+
 ## To assemble
 
   - 250 g lasagne sheets (the kind that needs no pre-cooking)
-  - 1 litre vegetable béchamel (see Vegetable béchamel)
   - 100 g grated cheese or a plant-based alternative
 
 ## Method
@@ -40,6 +48,14 @@ Stir in the tomato paste, pour in the wine and let it bubble for 2 minutes.
 Add the passata, oregano and bay leaf. Season with salt and pepper. Simmer over a low heat for 20–25 minutes, until thick.
 
 Remove the bay leaf and stir in the spinach until wilted.
+
+For the béchamel, heat the milk.
+
+Melt the butter in another pot. Add the flour a little at a time, stirring constantly. Cook for 1–2 minutes without browning.
+
+Add the hot milk little by little, whisking continuously.
+
+Once combined, stir for 5–10 minutes, until thick enough to coat the back of a spoon. Season with salt and nutmeg.
 
 Heat the oven to 180 °C.
 

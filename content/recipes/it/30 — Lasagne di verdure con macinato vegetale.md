@@ -19,10 +19,18 @@
   - sale
   - pepe nero
 
+## Besciamella
+
+  - 1 litro di latte o bevanda vegetale non zuccherata
+  - 100 g di burro o margarina
+  - 100 g di farina
+  - sale
+  - noce moscata appena grattugiata
+  - pepe nero (facoltativo)
+
 ## Per assemblare
 
   - 250 g di sfoglie per lasagne (di quelle che non richiedono precottura)
-  - 1 litro di besciamella di verdure (vedi Besciamella di verdure)
   - 100 g di formaggio grattugiato o un'alternativa vegetale
 
 ## Procedimento
@@ -40,6 +48,14 @@ Incorpora il concentrato di pomodoro, sfuma con il vino e lascia sobbollire 2 mi
 Aggiungi la passata, l'origano e l'alloro. Condisci con sale e pepe. Cuoci a fuoco basso per 20–25 minuti, finché il ragù è denso.
 
 Togli l'alloro e incorpora gli spinaci finché appassiscono.
+
+Per la besciamella, scalda il latte.
+
+Sciogli il burro in un altro tegame. Aggiungi la farina poco alla volta, mescolando di continuo. Cuoci 1–2 minuti senza far dorare.
+
+Aggiungi il latte caldo a poco a poco, sbattendo continuamente.
+
+Una volta incorporato, mescola per 5–10 minuti, finché si addensa abbastanza da ricoprire il dorso di un cucchiaio. Condisci con sale e noce moscata.
 
 Scalda il forno a 180 °C.
 
