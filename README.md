@@ -31,6 +31,7 @@ In English, Português and Italiano. Built phone-first for people with flour on 
 - **Tick off ingredients and steps** as you go. Your place is remembered, so a sleeping phone or a reload doesn't lose it.
 - **An estimated time on every recipe**, from start to table, on the list and on the recipe page.
 - **Search by name or ingredient** (accent-insensitive), filter to recipes with timers, jump straight to *Ingredients* or *Method*.
+- **Share a recipe** with one button: it opens your phone's share sheet, or copies to the clipboard where there isn't one. Recipes from the book go as a link in the language you're reading; ones you imported go as full text.
 - **Bring your own recipes**: import JSON or Markdown, remove what you don't want, restore the defaults any time.
 
 ### 👩‍🍳 Built for real kitchens

@@ -15,3 +15,6 @@ export const TimerIcon = ({ className }: Props) =>
 
 export const ScaleIcon = ({ className }: Props) =>
   svg(<><path d="M12 5v14.5M8 20h8M4.5 7.5h15" /><path d="M5 7.5 2.6 13a2.6 2.6 0 0 0 4.8 0L5 7.5zM19 7.5 16.6 13a2.6 2.6 0 0 0 4.8 0L19 7.5z" /><circle cx="12" cy="4.2" r="0.9" /></>, className);
+
+export const ShareIcon = ({ className }: Props) =>
+  svg(<><path d="M12 15V3.5M8 7.5l4-4 4 4" /><path d="M7.5 11H5.5v9.5h13V11h-2" /></>, className);

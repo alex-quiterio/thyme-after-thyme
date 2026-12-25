@@ -8,6 +8,7 @@ import type { Recipe } from "@recipes/domain/recipe";
 import { useMessages } from "@shared/useLocale";
 import { Inline } from "./Inline";
 import { messages } from "./messages";
+import { ShareButton } from "./ShareButton";
 import { StepTimerChips } from "./StepTimerChips";
 
 export function RecipeView({ book, shelf, recipe }: { book: RecipeBook; shelf: RecipeShelf; recipe: Recipe }) {
@@ -51,6 +52,7 @@ export function RecipeView({ book, shelf, recipe }: { book: RecipeBook; shelf: R
                 <ScaleIcon className="chip__icon" /> {m.scale}
               </button>
             )}
+            <ShareButton recipe={recipe} imported={shelf.origin(recipe.id) === "imported"} />
             <div className="sizer" role="group" aria-label={m.textSize}>
               {sizes.map((s, i) => (
                 <button key={s} aria-pressed={size === s} aria-label={m.sizeNames[i]} onClick={() => setSize(s)}>
