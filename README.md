@@ -26,12 +26,12 @@ In English, Português and Italiano. Built phone-first for people with flour on 
 ## ✨ What's inside
 
 ### 📖 A recipe book that cooks with you
-- **54 recipes in three languages**, nearly all vegetable, from *A Pequena Mesa Verde* / *The Little Green Table* / *La Piccola Tavola Verde*.
+- **67 recipes in three languages**, nearly all vegetable, from *A Pequena Mesa Verde* / *The Little Green Table* / *La Piccola Tavola Verde*.
 - **Every time written in a step becomes a button.** "Cook 5–7 minutes" turns into a ⏱ **5–7 min** chip that starts a real timer, right where you're reading. It keeps running on the Timers tab, and rings even if you wander off to another page.
 - **Tick off ingredients and steps** as you go. Your place is remembered, so a sleeping phone or a reload doesn't lose it.
 - **An estimated time on every recipe**, from start to table, on the list and on the recipe page.
 - **Vegan and vegetarian labels** on the list and on each recipe, with a filter for each (*Vegetarian* includes the vegan ones).
-- **Organised in sections**: starters and sides, soups, main courses, desserts, juices and smoothies, sauces and basics. The front page is a table of contents, and each section has its own page. Searching covers the whole book.
+- **Organised in sections**: starters and sides, soups, main courses, desserts, drinks and smoothies, sauces and basics. The front page is a table of contents, and each section has its own page. Searching covers the whole book.
 - **Search by name or ingredient** (accent-insensitive), filter to recipes with timers, jump straight to *Ingredients* or *Method*.
 - **Share a recipe** with one button: it opens your phone's share sheet, or copies to the clipboard where there isn't one. Recipes from the book go as a link in the language you're reading; ones you imported go as full text.
 - **Bring your own recipes**: import JSON or Markdown, remove what you don't want, restore the defaults any time.
