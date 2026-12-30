@@ -2,6 +2,8 @@
 
 ⏱ 1 h 20 min
 
+🌱 vegetarian
+
 ## Base
 
   - 200 g plain flour

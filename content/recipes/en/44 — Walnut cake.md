@@ -4,6 +4,8 @@
 
 ⏱ 1 h 5 min
 
+🌱 vegetarian
+
 ## Ingredients
 
   - 2 cups sugar

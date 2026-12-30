@@ -2,6 +2,8 @@
 
 ⏱ 1 h
 
+🌱 vegana
+
 ## **Método 1: Base Tradicional de Legumes**
 
 ### **Ingredientes**

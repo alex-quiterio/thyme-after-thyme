@@ -2,6 +2,8 @@
 
 ⏱ 1 h 10 min
 
+🌱 vegetariana
+
 ## Pasta
 
   - 150 g di margarina

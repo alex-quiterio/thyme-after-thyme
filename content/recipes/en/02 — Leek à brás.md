@@ -4,6 +4,8 @@
 
 ⏱ 35 min
 
+🌱 vegetarian
+
 ## Ingredients
 
   - 1 large packet of potato sticks (straw fries)

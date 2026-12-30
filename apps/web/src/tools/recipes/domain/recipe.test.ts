@@ -1,4 +1,5 @@
 import { describe, expect, test } from "bun:test";
+import { suits } from "./diet";
 import { findDurations, formatMinutes } from "./duration";
 import { matchesQuery, parseRecipe } from "./recipe";
 
@@ -112,6 +113,30 @@ describe("estimated total time", () => {
 
   test("optional", () => {
     expect(parseRecipe("07 — Tarte", doc).totalMinutes).toBeNull();
+  });
+});
+
+describe("diet", () => {
+  const at = (header: string) => parseRecipe("07 — Tarte", `# Tarte\n\n${header}\n\n## Método\n\nLeve ao forno 25 minutos.\n`);
+
+  test("the 🌱 line under the title, in every language and next to the time", () => {
+    expect(at("🌱 vegan").diet).toBe("vegan");
+    expect(at("⏱ 45 min\n\n🌱 vegetariana")).toMatchObject({ totalMinutes: 45, diet: "vegetarian" });
+    expect(at("Dieta: vegana").diet).toBe("vegan");
+    expect(at("🌱 vegan").sections.map((s) => s.title)).toEqual(["Método"]);
+  });
+
+  test("optional, and other text is left alone", () => {
+    expect(at("").diet).toBeNull();
+    const other = at("Diet: whatever you like");
+    expect(other.diet).toBeNull();
+    expect(other.sections[0]!.blocks).toHaveLength(1);
+  });
+
+  test("vegan recipes suit vegetarians, not the other way round", () => {
+    expect(suits("vegan", "vegetarian")).toBe(true);
+    expect(suits("vegetarian", "vegan")).toBe(false);
+    expect(suits(null, "vegetarian")).toBe(false);
   });
 });
 

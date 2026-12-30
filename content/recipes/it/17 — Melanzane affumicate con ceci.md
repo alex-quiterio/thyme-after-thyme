@@ -2,6 +2,8 @@
 
 ⏱ 50 min
 
+🌱 vegana
+
 ## Ingredienti
 
   - 2 melanzane

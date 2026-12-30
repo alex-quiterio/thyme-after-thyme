@@ -4,6 +4,8 @@
 
 ⏱ 1 h 15 min
 
+🌱 vegetarian
+
 ## Ingredients
 
   - 150 g dry brown or green lentils, or 1 can cooked lentils

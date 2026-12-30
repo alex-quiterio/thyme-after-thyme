@@ -2,6 +2,8 @@
 
 ⏱ 1 h
 
+🌱 vegan
+
 ## Method 1: Traditional vegetable base
 
 ### Ingredients

@@ -2,6 +2,8 @@
 
 ⏱ 35 min
 
+🌱 vegetariana
+
 ## **Ingredientes**
 
   - 1 cebola

@@ -2,6 +2,8 @@
 
 ⏱ 1 h 15 min
 
+🌱 vegetariana
+
 ## **Massa dos crepes**
 
   - 1,5 chávenas de farinha

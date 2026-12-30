@@ -4,6 +4,8 @@
 
 ⏱ 1 h 5 min
 
+🌱 vegetariana
+
 ## **Ingredientes**
 
   - 2 chávenas de açúcar

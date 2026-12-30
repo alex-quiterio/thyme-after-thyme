@@ -2,6 +2,8 @@
 
 ⏱ 2 h 15 min
 
+🌱 vegetariana
+
 ## Ingredientes
 
   - 1 pacote de bolachas Oro Saiwa (250 g)

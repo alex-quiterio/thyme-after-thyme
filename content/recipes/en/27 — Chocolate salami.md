@@ -2,6 +2,8 @@
 
 ⏱ 2 h 15 min
 
+🌱 vegetarian
+
 ## Ingredients
 
   - 1 packet of Oro Saiwa biscuits (250 g)

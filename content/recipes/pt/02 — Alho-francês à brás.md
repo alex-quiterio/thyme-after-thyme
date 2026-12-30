@@ -4,6 +4,8 @@
 
 ⏱ 35 min
 
+🌱 vegetariana
+
 ## **Ingredientes**
 
   - 1 pacote grande de batata palha

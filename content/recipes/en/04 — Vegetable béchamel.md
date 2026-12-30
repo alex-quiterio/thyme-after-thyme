@@ -2,6 +2,8 @@
 
 ⏱ 20 min
 
+🌱 vegan
+
 ## Ingredients
 
   - 1 litre milk or unsweetened plant-based drink

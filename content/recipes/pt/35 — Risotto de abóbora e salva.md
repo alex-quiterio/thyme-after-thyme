@@ -2,6 +2,8 @@
 
 ⏱ 45 min
 
+🌱 vegana
+
 ## **Ingredientes**
 
   - 500 g de abóbora ou abóbora-manteiga

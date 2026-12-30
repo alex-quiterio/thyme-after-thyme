@@ -4,6 +4,8 @@
 
 ⏱ 35 min
 
+🌱 vegan
+
 ## Ingredients
 
   - 300 g stale rustic bread

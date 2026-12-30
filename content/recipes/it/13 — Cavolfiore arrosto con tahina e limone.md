@@ -2,6 +2,8 @@
 
 ⏱ 45 min
 
+🌱 vegana
+
 ## Ingredienti
 
   - 1 cavolfiore

@@ -4,6 +4,8 @@
 
 ⏱ 1 h 15 min
 
+🌱 vegetariana
+
 ## **Ingredientes**
 
   - 150 g de lentilhas castanhas ou verdes secas, ou 1 lata de lentilhas cozidas

@@ -2,6 +2,8 @@
 
 ⏱ 2 h
 
+🌱 vegana
+
 ## Ragù
 
   - 2 cucchiai di olio d'oliva

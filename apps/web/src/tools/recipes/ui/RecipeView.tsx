@@ -40,6 +40,7 @@ export function RecipeView({ book, shelf, recipe }: { book: RecipeBook; shelf: R
           <h2 className="page__title">{recipe.title}</h2>
           {recipe.subtitle && <p className="page__subtitle">{recipe.subtitle}</p>}
           {recipe.totalMinutes !== null && <p className="page__time">{m.totalTime(formatMinutes(recipe.totalMinutes))}</p>}
+          {recipe.diet && <p className="diet"><span aria-hidden="true">🌱</span> {m.diet[recipe.diet]}</p>}
           {recipe.timerCount > 0 && (
             <p className="page__hint">{m.hint}</p>
           )}

@@ -2,6 +2,8 @@
 
 ⏱ 1 h 30 min
 
+🌱 vegetariana
+
 ## **Ingredientes**
 
   - 1 kg de beringelas (cerca de 3)

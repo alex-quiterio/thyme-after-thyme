@@ -2,6 +2,8 @@
 
 ⏱ 45 min
 
+🌱 vegetariana
+
 ## Ingredienti
 
   - 3 uova

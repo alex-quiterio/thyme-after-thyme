@@ -4,6 +4,8 @@
 
 ⏱ 45 min
 
+🌱 vegan
+
 ## Ingredients
 
   - 600 g floury potatoes

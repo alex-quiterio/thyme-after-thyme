@@ -2,6 +2,8 @@
 
 ⏱ 1 h 20 min
 
+🌱 vegetariana
+
 ## Base
 
   - 200 g di farina 00

@@ -2,6 +2,8 @@
 
 ⏱ 45 min
 
+🌱 vegan
+
 ## Ingredients
 
   - 500 g pumpkin or butternut squash

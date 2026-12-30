@@ -30,6 +30,7 @@ In English, Português and Italiano. Built phone-first for people with flour on 
 - **Every time written in a step becomes a button.** "Cook 5–7 minutes" turns into a ⏱ **5–7 min** chip that starts a real timer, right where you're reading. It keeps running on the Timers tab, and rings even if you wander off to another page.
 - **Tick off ingredients and steps** as you go. Your place is remembered, so a sleeping phone or a reload doesn't lose it.
 - **An estimated time on every recipe**, from start to table, on the list and on the recipe page.
+- **Vegan and vegetarian labels** on the list and on each recipe, with a filter for each (*Vegetarian* includes the vegan ones).
 - **Search by name or ingredient** (accent-insensitive), filter to recipes with timers, jump straight to *Ingredients* or *Method*.
 - **Share a recipe** with one button: it opens your phone's share sheet, or copies to the clipboard where there isn't one. Recipes from the book go as a link in the language you're reading; ones you imported go as full text.
 - **Bring your own recipes**: import JSON or Markdown, remove what you don't want, restore the defaults any time.
@@ -141,6 +142,8 @@ Recipes live in `content/recipes/{pt,en,it}/`, one file per recipe per language,
 
 ⏱ 10 min
 
+🌱 vegan
+
 ## Ingredients
   - 2 slices sourdough
   - 2 ripe tomatoes
@@ -152,10 +155,12 @@ Crush the tomato on top.
 
 Each line under *Method* is a step, and "3 minutes" becomes a timer button. The `⏱ 10 min` line under the title is the estimated total time ("⏱ 1 h 15 min" for longer ones; `Time: 10 min` works too). It is optional.
 
-A recipe can also be a `.json` file (sections of `ingredients`, `steps` and `text`, in the order you write them, with optional explicit `timers` on a step, and an optional `"time": "45 min"`). See [`content/recipe.example.json`](content/recipe.example.json) and [`content/recipe.schema.json`](content/recipe.schema.json); add `"$schema": "./recipe.schema.json"` for editor validation. Markdown and JSON can be mixed.
+The `🌱 vegan` or `🌱 vegetarian` line sets the label and the filters (`Diet: vegan` works too). Leave it out when the recipe is neither. In the default book, a recipe counts as vegan when every animal ingredient in it is optional or has a plant-based alternative written next to it.
+
+A recipe can also be a `.json` file (sections of `ingredients`, `steps` and `text`, in the order you write them, with optional explicit `timers` on a step, and an optional `"time": "45 min"` and `"diet": "vegan"`). See [`content/recipe.example.json`](content/recipe.example.json) and [`content/recipe.schema.json`](content/recipe.schema.json); add `"$schema": "./recipe.schema.json"` for editor validation. Markdown and JSON can be mixed.
 
 - Files are validated at build time, with the exact place of any mistake.
-- `bun run recipes:check` fails if the languages differ in structure (total time, sections, bullets, steps, timers), because step timers are matched by position.
+- `bun run recipes:check` fails if the languages differ in structure (total time, diet, sections, bullets, steps, timers), because step timers are matched by position.
 - Times are recognised in Portuguese, English and Italian ("5–7 minutos", "2–3 hours", "30 secondi").
 - Set `RECIPES_DIR=/path/to/folder` (containing `pt/`, `en/`, `it/`) to read recipes from anywhere.
 </details>

@@ -27,6 +27,12 @@ test("estimated total time", () => {
   expect(() => parseRecipeJson("07 — Tarte", { ...json, time: "a while" })).toThrow(/time must be a time like/);
 });
 
+test("diet", () => {
+  expect(parseRecipeJson("07 — Tarte", json).diet).toBeNull();
+  expect(parseRecipeJson("07 — Tarte", { ...json, diet: "vegetarian" }).diet).toBe("vegetarian");
+  expect(() => parseRecipeJson("07 — Tarte", { ...json, diet: "keto" })).toThrow(/diet must be/);
+});
+
 describe("JSON recipes", () => {
   const r = parseRecipeJson("07 — Tarte de amêndoa", json);
 

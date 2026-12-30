@@ -4,6 +4,8 @@
 
 ⏱ 1 h 5 min
 
+🌱 vegetariana
+
 ## Ingredienti
 
   - 2 tazze di zucchero

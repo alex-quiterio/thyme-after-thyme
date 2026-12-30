@@ -2,6 +2,8 @@
 
 ⏱ 1 h 15 min
 
+🌱 vegetarian
+
 ## Ingredients
 
   - 500 g spinach

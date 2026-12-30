@@ -2,6 +2,8 @@
 
 ⏱ 45 min
 
+🌱 vegetariana
+
 ## Ingredienti
 
   - 250 g di farina 00

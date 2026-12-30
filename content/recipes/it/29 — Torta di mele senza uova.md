@@ -2,6 +2,8 @@
 
 ⏱ 1 h 25 min
 
+🌱 vegetariana
+
 ## Ingredienti
 
   - 3 mele piccole oppure 2 grandi

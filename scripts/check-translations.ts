@@ -1,4 +1,4 @@
-// Every recipe must have the same shape in every language: same files, total time, sections, bullets,
+// Every recipe must have the same shape in every language: same files, total time, diet, sections, bullets,
 // steps and timers. Step timers are keyed by position, so a drifting translation breaks them.
 import { parseDocument } from "../apps/web/src/tools/recipes/domain/recipeDocument";
 import type { Recipe } from "../apps/web/src/tools/recipes/domain/recipe";
@@ -38,6 +38,9 @@ for (const lang of all.filter((l) => l !== REFERENCE)) {
     if (!other) continue;
     if (ref.totalMinutes !== other.totalMinutes) {
       problems.push(`${lang}/${String(n).padStart(2, "0")}: total time is ${other.totalMinutes ?? "missing"} min, ${REFERENCE} has ${ref.totalMinutes ?? "none"}`);
+    }
+    if (ref.diet !== other.diet) {
+      problems.push(`${lang}/${String(n).padStart(2, "0")}: diet is ${other.diet ?? "missing"}, ${REFERENCE} has ${ref.diet ?? "none"}`);
     }
     const a = shape(ref);
     const b = shape(other);

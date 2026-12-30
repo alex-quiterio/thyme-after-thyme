@@ -2,6 +2,8 @@
 
 ⏱ 45 min
 
+🌱 vegetariana
+
 ## **Ingredientes**
 
   - 250 g de farinha sem fermento

@@ -2,6 +2,8 @@
 
 ⏱ 1 h 10 min
 
+🌱 vegana
+
 ## Ingredienti
 
   - 1 kg di patatine novelle

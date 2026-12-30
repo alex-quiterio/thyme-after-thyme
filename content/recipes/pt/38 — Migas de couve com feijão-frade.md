@@ -4,6 +4,8 @@
 
 ⏱ 30 min
 
+🌱 vegana
+
 ## **Ingredientes**
 
   - 300 g de broa de milho ou pão rústico da véspera

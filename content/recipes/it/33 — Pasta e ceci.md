@@ -2,6 +2,8 @@
 
 ⏱ 40 min
 
+🌱 vegana
+
 ## Ingredienti
 
   - 3 cucchiai di olio d'oliva

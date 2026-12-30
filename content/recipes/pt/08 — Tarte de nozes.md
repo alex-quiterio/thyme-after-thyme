@@ -2,6 +2,8 @@
 
 ⏱ 1 h 10 min
 
+🌱 vegetariana
+
 ## **Massa**
 
   - 150 g de margarina

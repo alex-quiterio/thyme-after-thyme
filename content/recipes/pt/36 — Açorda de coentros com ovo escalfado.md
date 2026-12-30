@@ -4,6 +4,8 @@
 
 ⏱ 25 min
 
+🌱 vegetariana
+
 ## **Ingredientes**
 
   - 4 dentes de alho

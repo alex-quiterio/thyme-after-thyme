@@ -4,6 +4,8 @@
 
 ⏱ 45 min
 
+🌱 vegana
+
 ## Ingredienti
 
   - 600 g di patate farinose

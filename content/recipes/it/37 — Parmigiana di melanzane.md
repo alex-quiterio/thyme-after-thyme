@@ -2,6 +2,8 @@
 
 ⏱ 1 h 30 min
 
+🌱 vegetariana
+
 ## Ingredienti
 
   - 1 kg di melanzane (circa 3)

@@ -1,5 +1,7 @@
 # Salse, condimenti e piccole cose
 
+🌱 vegetariana
+
 ## Tahina al limone
 
   - 3 cucchiai di tahina

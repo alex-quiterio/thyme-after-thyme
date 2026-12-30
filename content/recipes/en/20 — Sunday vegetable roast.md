@@ -4,6 +4,8 @@
 
 ⏱ 1 h 15 min
 
+🌱 vegan
+
 ## Choose
 
   - potatoes

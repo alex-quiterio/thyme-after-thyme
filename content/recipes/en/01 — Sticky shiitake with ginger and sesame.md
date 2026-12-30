@@ -4,6 +4,8 @@
 
 ⏱ 30 min
 
+🌱 vegan
+
 ## Ingredients
 
   - 300 g rice

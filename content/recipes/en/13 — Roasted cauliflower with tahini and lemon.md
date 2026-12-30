@@ -2,6 +2,8 @@
 
 ⏱ 45 min
 
+🌱 vegan
+
 ## Ingredients
 
   - 1 cauliflower

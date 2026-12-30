@@ -51,6 +51,16 @@
   color: var(--sage-dark);
 }
 
+/* the vegan / vegetarian label, on the index and on the recipe page */
+.diet {
+  align-self: flex-start;
+  width: fit-content;
+  margin: 0.5rem 0 0; padding: 0.15rem 0.6rem;
+  font-family: var(--font-ui); font-weight: 600; font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--sage-dark);
+  border: 1px solid currentColor; border-radius: 999px;
+}
+
 .back, .pager a {
   display: inline-flex;
   align-items: center;

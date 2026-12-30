@@ -2,6 +2,8 @@
 
 ⏱ 1 h 15 min
 
+🌱 vegetariana
+
 ## **Ingredientes**
 
   - 500 g de espinafres

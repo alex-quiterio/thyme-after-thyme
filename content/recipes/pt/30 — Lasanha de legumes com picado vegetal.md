@@ -2,6 +2,8 @@
 
 ⏱ 2 h
 
+🌱 vegana
+
 ## **Ragù**
 
   - 2 c. de sopa de azeite

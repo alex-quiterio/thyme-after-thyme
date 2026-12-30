@@ -2,6 +2,8 @@
 
 ⏱ 1 h 15 min
 
+🌱 vegetarian
+
 ## Crêpe batter
 
   - 1.5 cups flour

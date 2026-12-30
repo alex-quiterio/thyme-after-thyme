@@ -4,6 +4,8 @@
 
 ⏱ 35 min
 
+🌱 vegetariana
+
 ## Ingredienti
 
   - 1 confezione grande di patatine a fiammifero

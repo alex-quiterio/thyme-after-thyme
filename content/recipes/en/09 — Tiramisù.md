@@ -2,6 +2,8 @@
 
 ⏱ 3 h
 
+🌱 vegetarian
+
 ## Ingredients
 
   - 3 whole eggs

@@ -2,6 +2,8 @@
 
 ⏱ 1 h
 
+🌱 vegana
+
 ## Metodo 1: Base tradizionale di verdure
 
 ### Ingredienti

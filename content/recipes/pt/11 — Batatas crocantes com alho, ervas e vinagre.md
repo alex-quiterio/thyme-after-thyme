@@ -2,6 +2,8 @@
 
 ⏱ 1 h 10 min
 
+🌱 vegana
+
 ## **Ingredientes**
 
   - 1 kg de batatinhas

@@ -2,6 +2,8 @@
 
 ⏱ 20 min
 
+🌱 vegana
+
 ## **Ingredientes**
 
   - 1 litro de leite ou bebida vegetal sem açúcar

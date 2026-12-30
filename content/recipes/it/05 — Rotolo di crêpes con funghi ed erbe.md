@@ -2,6 +2,8 @@
 
 ⏱ 1 h 15 min
 
+🌱 vegetariana
+
 ## Pastella per le crêpes
 
   - 1,5 tazze di farina

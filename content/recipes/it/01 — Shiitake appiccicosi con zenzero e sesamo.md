@@ -4,6 +4,8 @@
 
 ⏱ 30 min
 
+🌱 vegana
+
 ## Ingredienti
 
   - 300 g di riso

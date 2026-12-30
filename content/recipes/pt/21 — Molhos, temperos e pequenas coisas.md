@@ -1,5 +1,7 @@
 # **Molhos, temperos e pequenas coisas**
 
+🌱 vegetariana
+
 ## **Tahine de limão**
 
   - 3 c. de sopa de tahine

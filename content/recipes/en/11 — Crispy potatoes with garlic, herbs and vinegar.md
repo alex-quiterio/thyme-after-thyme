@@ -2,6 +2,8 @@
 
 ⏱ 1 h 10 min
 
+🌱 vegan
+
 ## Ingredients
 
   - 1 kg baby potatoes

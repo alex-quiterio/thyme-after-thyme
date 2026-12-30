@@ -2,6 +2,8 @@
 
 ⏱ 1 h 25 min
 
+🌱 vegetariana
+
 ## Ingredientes
 
   - 3 maçãs pequenas ou 2 grandes

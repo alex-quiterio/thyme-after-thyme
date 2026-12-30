@@ -2,6 +2,8 @@
 
 ⏱ 2 h
 
+🌱 vegan
+
 ## Ragù
 
   - 2 tbsp olive oil

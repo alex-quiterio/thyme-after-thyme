@@ -47,6 +47,7 @@ function toJsonRecipe(recipe: Recipe) {
     title: recipe.title,
     ...(recipe.subtitle ? { subtitle: recipe.subtitle } : {}),
     ...(recipe.totalMinutes !== null ? { time: formatMinutes(recipe.totalMinutes) } : {}),
+    ...(recipe.diet ? { diet: recipe.diet } : {}),
     sections,
   };
 }
@@ -66,6 +67,7 @@ for (const lang of await languages()) {
     const kinds = (r: Recipe) => r.sections.flatMap((s) => s.blocks.map((b) => b.kind)).join();
     if (kinds(back) !== kinds(original)) throw new Error(`${lang}/${original.id}: structure changed in export`);
     if (back.totalMinutes !== original.totalMinutes) throw new Error(`${lang}/${original.id}: total time changed in export`);
+    if (back.diet !== original.diet) throw new Error(`${lang}/${original.id}: diet changed in export`);
     if (back.timerCount !== original.timerCount) throw new Error(`${lang}/${original.id}: timers differ (${back.timerCount} vs ${original.timerCount})`);
     timers += back.timerCount;
   });

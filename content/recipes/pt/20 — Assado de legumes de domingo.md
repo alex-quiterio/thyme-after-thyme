@@ -4,6 +4,8 @@
 
 ⏱ 1 h 15 min
 
+🌱 vegana
+
 ## **Escolha**
 
   - batatas

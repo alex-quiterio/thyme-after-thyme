@@ -1,5 +1,7 @@
 # Sauces, seasonings and little things
 
+🌱 vegetarian
+
 ## Lemon tahini
 
   - 3 tbsp tahini

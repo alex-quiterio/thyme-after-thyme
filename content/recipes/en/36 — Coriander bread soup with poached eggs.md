@@ -4,6 +4,8 @@
 
 ⏱ 25 min
 
+🌱 vegetarian
+
 ## Ingredients
 
   - 4 cloves garlic

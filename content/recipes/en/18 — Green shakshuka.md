@@ -2,6 +2,8 @@
 
 ⏱ 35 min
 
+🌱 vegetarian
+
 ## Ingredients
 
   - 1 onion

@@ -2,6 +2,8 @@
 
 ⏱ 20 min
 
+🌱 vegan
+
 ## Ingredients
 
   - 250 g noodles

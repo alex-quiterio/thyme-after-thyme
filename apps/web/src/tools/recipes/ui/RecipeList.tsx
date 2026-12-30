@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import type { RecipeBook, RecipeShelf } from "@recipes/application/recipeBook";
+import { suits, type Diet } from "@recipes/domain/diet";
 import { formatMinutes } from "@recipes/domain/duration";
 import { useLocale, useMessages } from "@shared/useLocale";
 import { rememberListScroll } from "./listScroll";
@@ -8,10 +9,12 @@ import { messages } from "./messages";
 const MAX_BYTES = 2_000_000;
 
 type Notice = { added: number; unchanged: number; errors: string[] };
-type Filter = "all" | "timers" | "notes";
+type Filter = "all" | Diet | "timers" | "notes";
 
-const filters: Array<{ id: Filter; matches: (r: { timerCount: number; kind: string }) => boolean }> = [
+const filters: Array<{ id: Filter; matches: (r: { timerCount: number; kind: string; diet: Diet | null }) => boolean }> = [
   { id: "all", matches: () => true },
+  { id: "vegetarian", matches: (r) => suits(r.diet, "vegetarian") }, // vegan recipes included
+  { id: "vegan", matches: (r) => suits(r.diet, "vegan") },
   { id: "timers", matches: (r) => r.timerCount > 0 },
   { id: "notes", matches: (r) => r.kind === "note" },
 ];
@@ -27,7 +30,7 @@ export function RecipeList({ book, shelf }: { book: RecipeBook; shelf: RecipeShe
   const footer = useRef<HTMLDetailsElement>(null);
   const active = filters.find((f) => f.id === filter) ?? filters[0]!;
   const results = shelf.search(query).filter(active.matches);
-  const filterText: Record<Filter, string> = { all: m.filterAll, timers: m.filterTimers, notes: m.filterNotes };
+  const filterText: Record<Filter, string> = { all: m.filterAll, vegetarian: m.filterVegetarian, vegan: m.filterVegan, timers: m.filterTimers, notes: m.filterNotes };
 
   // after an import the result is at the bottom of a long list: bring it into view
   useEffect(() => {
@@ -99,6 +102,7 @@ export function RecipeList({ book, shelf }: { book: RecipeBook; shelf: RecipeShe
                 <span className="index-card__no">{r.number !== null ? String(r.number).padStart(2, "0") : "★"}</span>
                 <span className="index-card__title">{r.title}</span>
                 {r.subtitle && <span className="index-card__sub">{r.subtitle}</span>}
+                {r.diet && <span className="diet"><span aria-hidden="true">🌱</span> {m.diet[r.diet]}</span>}
                 <span className="index-card__meta">
                   {r.kind === "note" ? m.notes : m.recipe}
                   {r.totalMinutes !== null && <> · {m.about(formatMinutes(r.totalMinutes))}</>}

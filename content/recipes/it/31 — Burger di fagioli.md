@@ -2,6 +2,8 @@
 
 ⏱ 1 h
 
+🌱 vegana
+
 ## Ingredienti
 
   - 400 g di fagioli rossi o fagioli neri cotti, scolati

@@ -2,6 +2,8 @@
 
 ⏱ 40 min
 
+🌱 vegana
+
 ## **Ingredientes**
 
   - 3 c. de sopa de azeite

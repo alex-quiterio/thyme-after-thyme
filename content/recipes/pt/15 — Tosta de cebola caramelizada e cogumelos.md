@@ -2,6 +2,8 @@
 
 ⏱ 45 min
 
+🌱 vegana
+
 ## **Ingredientes**
 
   - 2 cebolas

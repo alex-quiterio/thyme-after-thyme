@@ -4,6 +4,8 @@
 
 ⏱ 25 min
 
+🌱 vegetariana
+
 ## Ingredienti
 
   - 4 spicchi d'aglio

@@ -1,5 +1,7 @@
 ⏱ 10 min
 
+🌱 vegan
+
 **Yellow Juice**
 
   - 1 small collard green leaf (no stalks)

@@ -2,6 +2,8 @@
 
 ⏱ 1 h 15 min
 
+🌱 vegetariana
+
 ## Ingredienti
 
   - 500 g di spinaci

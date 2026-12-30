@@ -2,6 +2,8 @@
 
 ⏱ 1 h 10 min
 
+🌱 vegetarian
+
 ## Pastry
 
   - 150 g margarine

@@ -2,6 +2,8 @@
 
 ⏱ 45 min
 
+🌱 vegana
+
 ## Ingredienti
 
   - 500 g di zucca o zucca butternut

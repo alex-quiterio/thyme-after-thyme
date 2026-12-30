@@ -2,6 +2,8 @@
 
 ⏱ 45 min
 
+🌱 vegan
+
 ## Ingredients
 
   - 2 tbsp olive oil

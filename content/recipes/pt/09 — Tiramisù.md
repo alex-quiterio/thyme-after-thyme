@@ -2,6 +2,8 @@
 
 ⏱ 3 h
 
+🌱 vegetariana
+
 ## **Ingredientes**
 
   - 3 ovos inteiros

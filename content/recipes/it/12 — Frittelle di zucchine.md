@@ -2,6 +2,8 @@
 
 ⏱ 35 min
 
+🌱 vegetariana
+
 ## Ingredienti
 
   - 2 zucchine

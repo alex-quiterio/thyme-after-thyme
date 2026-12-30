@@ -2,6 +2,8 @@
 
 ⏱ 25 min
 
+🌱 vegana
+
 ## **Ingredientes**
 
   - 320 g de orecchiette

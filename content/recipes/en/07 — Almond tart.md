@@ -2,6 +2,8 @@
 
 ⏱ 45 min
 
+🌱 vegetarian
+
 ## Ingredients
 
   - 3 eggs

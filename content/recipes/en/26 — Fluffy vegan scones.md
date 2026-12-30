@@ -4,6 +4,8 @@
 
 ⏱ 35 min
 
+🌱 vegan
+
 ## Dry ingredients
 
   - 2 cups (about 250 g) flour

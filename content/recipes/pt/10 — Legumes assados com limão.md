@@ -2,6 +2,8 @@
 
 ⏱ 50 min
 
+🌱 vegana
+
 ## **Ingredientes**
 
   - 1 courgette

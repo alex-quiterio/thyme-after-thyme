@@ -2,6 +2,8 @@
 
 ⏱ 1 h 25 min
 
+🌱 vegetarian
+
 ## Ingredients
 
   - 3 small apples or 2 large

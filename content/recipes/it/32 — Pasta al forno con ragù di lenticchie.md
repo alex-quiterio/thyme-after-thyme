@@ -4,6 +4,8 @@
 
 ⏱ 1 h 15 min
 
+🌱 vegetariana
+
 ## Ingredienti
 
   - 150 g di lenticchie marroni o verdi secche, oppure 1 barattolo di lenticchie cotte

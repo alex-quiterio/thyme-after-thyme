@@ -4,6 +4,8 @@
 
 ⏱ 35 min
 
+🌱 vegana
+
 ## Ingredientes secos
 
   - 2 chávenas (cerca de 250 g) de farinha

@@ -2,6 +2,8 @@
 
 ⏱ 1 h 30 min
 
+🌱 vegetarian
+
 ## Ingredients
 
   - 1 kg aubergines (about 3)
