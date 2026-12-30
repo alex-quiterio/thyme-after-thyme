@@ -4,6 +4,8 @@
 
 🌱 vegetarian
 
+🍽 dessert
+
 ## Ingredients
 
   - 1 packet of Oro Saiwa biscuits (250 g)

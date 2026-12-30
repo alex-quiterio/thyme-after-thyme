@@ -6,6 +6,8 @@
 
 🌱 vegetariana
 
+🍽 sobremesa
+
 ## **Ingredientes**
 
   - 2 chávenas de açúcar

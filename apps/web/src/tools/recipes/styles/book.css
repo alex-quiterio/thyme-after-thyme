@@ -24,6 +24,17 @@
   grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
   gap: 1rem;
 }
+/* the contents page has a tile per section; each section has its own page */
+.section-card { min-height: 9rem; }
+.section-head__title { margin: 0.3rem 0 0; font-weight: 700; font-style: italic; font-size: clamp(2rem, 6.5vw, 2.8rem); color: var(--on-page-accent); }
+
+/* search and filter results, grouped by section */
+.course__title {
+  margin: 0 0 0.9rem; padding-bottom: 0.35rem;
+  font-weight: 700; font-style: italic; font-size: 1.7rem;
+  color: var(--on-page-accent);
+  border-bottom: 1px solid rgba(var(--on-page-rgb), 0.25);
+}
 .index-card {
   position: relative;
   display: flex;

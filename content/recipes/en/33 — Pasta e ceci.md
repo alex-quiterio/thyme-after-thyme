@@ -4,6 +4,8 @@
 
 🌱 vegan
 
+🍽 main
+
 ## Ingredients
 
   - 3 tbsp olive oil

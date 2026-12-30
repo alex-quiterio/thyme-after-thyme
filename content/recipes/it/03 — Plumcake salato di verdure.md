@@ -4,6 +4,8 @@
 
 🌱 vegetariana
 
+🍽 piatto principale
+
 ## Base
 
   - 200 g di farina 00

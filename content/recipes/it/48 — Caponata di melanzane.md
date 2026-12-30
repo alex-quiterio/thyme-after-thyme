@@ -6,6 +6,8 @@
 
 🌱 vegana
 
+🍽 antipasto
+
 ## Ingredienti
 
   - 800 g di melanzane

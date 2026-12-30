@@ -2,6 +2,8 @@
 
 🌱 vegana
 
+🍽 bevanda
+
 **Succo giallo**
 
   - 1 piccola foglia di cavolo (senza gambo)

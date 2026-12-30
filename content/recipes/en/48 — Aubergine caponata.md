@@ -6,6 +6,8 @@
 
 🌱 vegan
 
+🍽 starter
+
 ## Ingredients
 
   - 800 g aubergines

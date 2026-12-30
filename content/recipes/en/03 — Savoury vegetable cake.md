@@ -4,6 +4,8 @@
 
 🌱 vegetarian
 
+🍽 main
+
 ## Base
 
   - 200 g plain flour

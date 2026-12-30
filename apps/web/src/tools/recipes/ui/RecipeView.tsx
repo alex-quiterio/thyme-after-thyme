@@ -10,6 +10,7 @@ import { Inline } from "./Inline";
 import { messages } from "./messages";
 import { ShareButton } from "./ShareButton";
 import { StepTimerChips } from "./StepTimerChips";
+import { sectionHref } from "./useRecipeRoute";
 
 export function RecipeView({ book, shelf, recipe }: { book: RecipeBook; shelf: RecipeShelf; recipe: Recipe }) {
   const m = useMessages(messages);
@@ -32,7 +33,7 @@ export function RecipeView({ book, shelf, recipe }: { book: RecipeBook; shelf: R
 
   return (
     <>
-      <a className="back" href="#/recipes">{m.back}</a>
+      <a className="back" href={sectionHref(recipe.course)}>← {recipe.course ? m.courses[recipe.course] : m.noCourse}</a>
 
       <article className="sheet page" data-size={size}>
         <header>
@@ -144,7 +145,7 @@ export function RecipeView({ book, shelf, recipe }: { book: RecipeBook; shelf: R
         onClick={() => {
           if (!window.confirm(m.confirmRemove(recipe.title))) return;
           book.remove(recipe.id);
-          window.location.hash = "#/recipes";
+          window.location.hash = sectionHref(recipe.course);
         }}
       >
         {m.removeThis}

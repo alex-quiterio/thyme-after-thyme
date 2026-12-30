@@ -6,6 +6,8 @@
 
 🌱 vegana
 
+🍽 salsa
+
 ## Ingredienti
 
   - 3/4 di tazza di cocco grattugiato

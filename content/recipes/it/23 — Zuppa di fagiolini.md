@@ -4,6 +4,8 @@
 
 🌱 vegana
 
+🍽 zuppa
+
 ## Metodo 1: Base tradizionale di verdure
 
 ### Ingredienti

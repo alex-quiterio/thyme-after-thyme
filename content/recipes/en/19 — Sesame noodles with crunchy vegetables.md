@@ -4,6 +4,8 @@
 
 🌱 vegan
 
+🍽 main
+
 ## Ingredients
 
   - 250 g noodles

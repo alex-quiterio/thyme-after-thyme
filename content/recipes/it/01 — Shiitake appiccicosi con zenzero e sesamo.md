@@ -6,6 +6,8 @@
 
 🌱 vegana
 
+🍽 piatto principale
+
 ## Ingredienti
 
   - 300 g di riso

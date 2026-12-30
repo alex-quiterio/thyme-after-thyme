@@ -4,6 +4,8 @@
 
 🌱 vegana
 
+🍽 salsa
+
 ## Ingredienti
 
   - 1 litro di latte o bevanda vegetale non zuccherata

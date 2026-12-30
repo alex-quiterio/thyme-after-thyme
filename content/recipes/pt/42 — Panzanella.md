@@ -6,6 +6,8 @@
 
 🌱 vegana
 
+🍽 entrada
+
 ## **Ingredientes**
 
   - 300 g de pão rústico duro

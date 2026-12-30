@@ -4,6 +4,8 @@
 
 🌱 vegana
 
+🍽 prato principal
+
 ## **Ingredientes**
 
   - 400 g de feijão encarnado ou feijão preto cozido, escorrido

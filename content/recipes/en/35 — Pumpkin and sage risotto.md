@@ -4,6 +4,8 @@
 
 🌱 vegan
 
+🍽 main
+
 ## Ingredients
 
   - 500 g pumpkin or butternut squash

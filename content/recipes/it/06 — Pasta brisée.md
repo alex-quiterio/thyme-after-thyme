@@ -4,6 +4,8 @@
 
 🌱 vegetariana
 
+🍽 salsa
+
 ## Ingredienti
 
   - 250 g di farina 00

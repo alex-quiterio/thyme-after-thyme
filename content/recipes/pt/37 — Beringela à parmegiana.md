@@ -4,6 +4,8 @@
 
 🌱 vegetariana
 
+🍽 prato principal
+
 ## **Ingredientes**
 
   - 1 kg de beringelas (cerca de 3)

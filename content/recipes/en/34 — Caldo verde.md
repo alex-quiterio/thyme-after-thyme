@@ -6,6 +6,8 @@
 
 🌱 vegan
 
+🍽 soup
+
 ## Ingredients
 
   - 600 g floury potatoes

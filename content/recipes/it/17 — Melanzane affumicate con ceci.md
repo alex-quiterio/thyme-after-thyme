@@ -4,6 +4,8 @@
 
 🌱 vegana
 
+🍽 piatto principale
+
 ## Ingredienti
 
   - 2 melanzane

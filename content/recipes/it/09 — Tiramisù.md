@@ -4,6 +4,8 @@
 
 🌱 vegetariana
 
+🍽 dolce
+
 ## Ingredienti
 
   - 3 uova intere

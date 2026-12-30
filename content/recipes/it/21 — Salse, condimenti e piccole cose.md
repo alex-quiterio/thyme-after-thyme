@@ -2,6 +2,8 @@
 
 🌱 vegetariana
 
+🍽 salsa
+
 ## Tahina al limone
 
   - 3 cucchiai di tahina

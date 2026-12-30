@@ -6,6 +6,8 @@
 
 🌱 vegana
 
+🍽 entrada
+
 ## **Ingredientes**
 
   - 2 c. de sopa de azeite

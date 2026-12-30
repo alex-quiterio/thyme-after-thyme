@@ -6,6 +6,8 @@
 
 🌱 vegana
 
+🍽 prato principal
+
 ## **Puré**
 
   - 1 kg de batatas

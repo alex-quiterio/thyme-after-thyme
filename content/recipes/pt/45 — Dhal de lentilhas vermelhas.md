@@ -6,6 +6,8 @@
 
 🌱 vegana
 
+🍽 prato principal
+
 ## **Ingredientes**
 
   - 190 g de lentilhas vermelhas secas

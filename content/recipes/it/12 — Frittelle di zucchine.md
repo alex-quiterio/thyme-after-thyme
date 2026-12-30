@@ -4,6 +4,8 @@
 
 🌱 vegetariana
 
+🍽 antipasto
+
 ## Ingredienti
 
   - 2 zucchine

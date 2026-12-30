@@ -4,6 +4,8 @@
 
 🌱 vegetariana
 
+🍽 sobremesa
+
 ## Ingredientes
 
   - 1 pacote de bolachas Oro Saiwa (250 g)

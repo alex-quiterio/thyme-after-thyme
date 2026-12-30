@@ -4,6 +4,8 @@
 
 🌱 vegetarian
 
+🍽 main
+
 ## Ingredients
 
   - 500 g spinach

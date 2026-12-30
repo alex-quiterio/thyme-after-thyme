@@ -4,6 +4,8 @@
 
 🌱 vegetariana
 
+🍽 piatto principale
+
 ## Ingredienti
 
   - 1 cipolla

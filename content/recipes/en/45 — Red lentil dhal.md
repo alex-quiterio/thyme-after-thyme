@@ -6,6 +6,8 @@
 
 🌱 vegan
 
+🍽 main
+
 ## Ingredients
 
   - 190 g dry red lentils

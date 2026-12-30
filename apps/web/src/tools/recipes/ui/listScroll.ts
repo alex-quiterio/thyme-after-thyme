@@ -1,6 +1,7 @@
-/** Where the recipe list was scrolled to, so "back" from a recipe returns you to the same spot. */
-let position = 0;
+/** Where a list was scrolled to when you left it, so "back" returns you to the same spot on that page only. */
+let saved = { page: "", y: 0 };
+const page = () => window.location.hash || "#/recipes";
 export const rememberListScroll = () => {
-  position = window.scrollY;
+  saved = { page: page(), y: window.scrollY };
 };
-export const savedListScroll = () => position;
+export const savedListScroll = () => (saved.page === page() ? saved.y : 0);

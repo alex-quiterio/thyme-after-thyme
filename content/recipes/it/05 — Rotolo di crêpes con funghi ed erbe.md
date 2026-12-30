@@ -4,6 +4,8 @@
 
 🌱 vegetariana
 
+🍽 piatto principale
+
 ## Pastella per le crêpes
 
   - 1,5 tazze di farina

@@ -4,6 +4,8 @@
 
 🌱 vegetariana
 
+🍽 sobremesa
+
 ## Ingredientes
 
   - 3 maçãs pequenas ou 2 grandes

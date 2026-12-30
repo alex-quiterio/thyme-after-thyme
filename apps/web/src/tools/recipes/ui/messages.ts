@@ -1,7 +1,7 @@
 import type { Localized } from "@shared/locales";
 
 const en = {
-  back: "← All recipes",
+  back: "← All sections",
   coverLabel: "Cookbook",
   searchLabel: "Search recipes",
   searchPlaceholder: "Search by name or ingredient…",
@@ -33,6 +33,10 @@ const en = {
   filterVegetarian: "Vegetarian",
   filterVegan: "Vegan",
   diet: { vegan: "vegan", vegetarian: "vegetarian" },
+  courseLabel: "Sections",
+  courses: { starter: "Starters & sides", soup: "Soups", main: "Main courses", dessert: "Desserts & baking", drink: "Juices & smoothies", sauce: "Sauces, dips & basics" },
+  noCourse: "Notes & more",
+  recipeCount: (n: number) => `${n} recipe${n === 1 ? "" : "s"}`,
   filterTimers: "⏱ With timers",
   filterNotes: "Notes",
   nothingHere: "Nothing here yet.",
@@ -61,7 +65,7 @@ const en = {
 export const messages: Localized<typeof en> = {
   en,
   pt: {
-    back: "← Todas as receitas",
+    back: "← Todas as secções",
     coverLabel: "Caderno de receitas",
     searchLabel: "Pesquisar receitas",
     searchPlaceholder: "Pesquisar por nome ou ingrediente…",
@@ -93,6 +97,10 @@ export const messages: Localized<typeof en> = {
     filterVegetarian: "Vegetarianas",
     filterVegan: "Veganas",
     diet: { vegan: "vegana", vegetarian: "vegetariana" },
+    courseLabel: "Secções",
+    courses: { starter: "Entradas e acompanhamentos", soup: "Sopas", main: "Pratos principais", dessert: "Sobremesas e bolos", drink: "Sumos e batidos", sauce: "Molhos, pastas e bases" },
+    noCourse: "Notas e outras",
+    recipeCount: (n) => `${n} receita${n === 1 ? "" : "s"}`,
     filterTimers: "⏱ Com temporizador",
     filterNotes: "Notas",
     nothingHere: "Ainda nada por aqui.",
@@ -118,7 +126,7 @@ export const messages: Localized<typeof en> = {
     confirmRemove: (title) => `Remover “${title}” do seu caderno? Pode repor as receitas originais quando quiser.`,
   },
   it: {
-    back: "← Tutte le ricette",
+    back: "← Tutte le sezioni",
     coverLabel: "Ricettario",
     searchLabel: "Cerca ricette",
     searchPlaceholder: "Cerca per nome o ingrediente…",
@@ -150,6 +158,10 @@ export const messages: Localized<typeof en> = {
     filterVegetarian: "Vegetariane",
     filterVegan: "Vegane",
     diet: { vegan: "vegana", vegetarian: "vegetariana" },
+    courseLabel: "Sezioni",
+    courses: { starter: "Antipasti e contorni", soup: "Zuppe", main: "Piatti principali", dessert: "Dolci e torte", drink: "Succhi e frullati", sauce: "Salse, creme e basi" },
+    noCourse: "Note e altro",
+    recipeCount: (n) => `${n} ${n === 1 ? "ricetta" : "ricette"}`,
     filterTimers: "⏱ Con timer",
     filterNotes: "Note",
     nothingHere: "Ancora niente qui.",

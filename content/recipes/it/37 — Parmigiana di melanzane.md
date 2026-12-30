@@ -4,6 +4,8 @@
 
 🌱 vegetariana
 
+🍽 piatto principale
+
 ## Ingredienti
 
   - 1 kg di melanzane (circa 3)

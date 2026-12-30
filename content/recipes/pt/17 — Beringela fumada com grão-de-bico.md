@@ -4,6 +4,8 @@
 
 🌱 vegana
 
+🍽 prato principal
+
 ## **Ingredientes**
 
   - 2 beringelas

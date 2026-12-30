@@ -4,6 +4,8 @@
 
 🌱 vegetariana
 
+🍽 entrada
+
 ## **Ingredientes**
 
   - 2 courgettes

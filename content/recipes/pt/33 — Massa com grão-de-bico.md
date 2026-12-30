@@ -4,6 +4,8 @@
 
 🌱 vegana
 
+🍽 prato principal
+
 ## **Ingredientes**
 
   - 3 c. de sopa de azeite

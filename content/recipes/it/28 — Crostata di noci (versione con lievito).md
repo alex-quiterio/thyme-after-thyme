@@ -4,6 +4,8 @@
 
 🌱 vegetariana
 
+🍽 dolce
+
 ## Pasta
 
   - 150 g di margarina

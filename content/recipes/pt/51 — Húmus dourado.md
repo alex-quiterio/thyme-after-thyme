@@ -6,6 +6,8 @@
 
 🌱 vegana
 
+🍽 molho
+
 ## **Ingredientes**
 
   - 200 g de grão-de-bico cozido

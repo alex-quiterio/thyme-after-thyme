@@ -4,6 +4,8 @@
 
 🌱 vegana
 
+🍽 piatto principale
+
 ## Ingredienti
 
   - 400 g di fagioli rossi o fagioli neri cotti, scolati

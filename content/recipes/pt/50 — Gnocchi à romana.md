@@ -6,6 +6,8 @@
 
 🌱 vegana
 
+🍽 prato principal
+
 ## **Ingredientes**
 
   - 1 litro de bebida de soja

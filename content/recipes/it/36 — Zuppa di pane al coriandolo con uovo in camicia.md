@@ -6,6 +6,8 @@
 
 🌱 vegetariana
 
+🍽 zuppa
+
 ## Ingredienti
 
   - 4 spicchi d'aglio

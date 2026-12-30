@@ -6,6 +6,8 @@
 
 🌱 vegetariana
 
+🍽 piatto principale
+
 ## Ingredienti
 
   - 1 confezione grande di patatine a fiammifero

@@ -6,6 +6,8 @@
 
 🌱 vegana
 
+🍽 salsa
+
 ## Ingredienti
 
   - 200 g di ceci cotti

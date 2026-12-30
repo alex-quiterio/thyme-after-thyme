@@ -1,4 +1,5 @@
 import { describe, expect, test } from "bun:test";
+import { byCourse } from "./course";
 import { suits } from "./diet";
 import { findDurations, formatMinutes } from "./duration";
 import { matchesQuery, parseRecipe } from "./recipe";
@@ -137,6 +138,28 @@ describe("diet", () => {
     expect(suits("vegan", "vegetarian")).toBe(true);
     expect(suits("vegetarian", "vegan")).toBe(false);
     expect(suits(null, "vegetarian")).toBe(false);
+  });
+});
+
+describe("course", () => {
+  const at = (header: string) => parseRecipe("07 — Tarte", `# Tarte\n\n${header}\n\n## Método\n\nLeve ao forno 25 minutos.\n`);
+
+  test("the 🍽 line under the title, in every language and next to the others", () => {
+    expect(at("🍽 soup").course).toBe("soup");
+    expect(at("🍽️ prato principal").course).toBe("main");
+    expect(at("Portata: dolce").course).toBe("dessert");
+    expect(at("⏱ 45 min\n\n🌱 vegana\n\n🍽 sobremesa")).toMatchObject({ totalMinutes: 45, diet: "vegan", course: "dessert" });
+    expect(at("🍽 soup").sections.map((s) => s.title)).toEqual(["Método"]);
+  });
+
+  test("optional, and other text is left alone", () => {
+    expect(at("").course).toBeNull();
+    expect(at("Course: whatever you like").sections[0]!.blocks).toHaveLength(1);
+  });
+
+  test("groups in book order, without a course last, no empty groups", () => {
+    const groups = byCourse([at(""), at("🍽 dessert"), at("🍽 soup"), at("🍽 dessert")]);
+    expect(groups.map((g) => [g.course, g.items.length])).toEqual([["soup", 1], ["dessert", 2], [null, 1]]);
   });
 });
 

@@ -6,6 +6,8 @@
 
 🌱 vegana
 
+🍽 piatto principale
+
 ## Ingredienti
 
   - 1 zucca butternut

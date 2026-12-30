@@ -4,6 +4,8 @@
 
 ⏱ 45 min
 
+🍽 piatto principale
+
 ## Ingredienti
 
   - 1 cucchiaio di olio d'oliva

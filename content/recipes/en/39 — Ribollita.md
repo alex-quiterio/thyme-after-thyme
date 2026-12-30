@@ -6,6 +6,8 @@
 
 🌱 vegan
 
+🍽 soup
+
 ## Ingredients
 
   - 3 tbsp olive oil

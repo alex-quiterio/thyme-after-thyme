@@ -6,6 +6,8 @@
 
 🌱 vegan
 
+🍽 sauce
+
 ## Ingredients
 
   - 3/4 cup desiccated coconut

@@ -4,6 +4,8 @@
 
 ⏱ 45 min
 
+🍽 main
+
 ## Ingredients
 
   - 1 tbsp olive oil

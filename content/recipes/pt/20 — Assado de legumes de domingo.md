@@ -6,6 +6,8 @@
 
 🌱 vegana
 
+🍽 prato principal
+
 ## **Escolha**
 
   - batatas

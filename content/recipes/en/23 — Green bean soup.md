@@ -4,6 +4,8 @@
 
 🌱 vegan
 
+🍽 soup
+
 ## Method 1: Traditional vegetable base
 
 ### Ingredients

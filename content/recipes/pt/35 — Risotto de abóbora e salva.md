@@ -4,6 +4,8 @@
 
 🌱 vegana
 
+🍽 prato principal
+
 ## **Ingredientes**
 
   - 500 g de abóbora ou abóbora-manteiga

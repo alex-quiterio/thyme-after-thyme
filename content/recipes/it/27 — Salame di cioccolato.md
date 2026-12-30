@@ -4,6 +4,8 @@
 
 🌱 vegetariana
 
+🍽 dolce
+
 ## Ingredienti
 
   - 1 scatola di Oro Saiwa (250 g)

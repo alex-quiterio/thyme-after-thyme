@@ -6,6 +6,8 @@
 
 🌱 vegana
 
+🍽 entrada
+
 ## **Ingredientes**
 
   - 800 g de beringelas

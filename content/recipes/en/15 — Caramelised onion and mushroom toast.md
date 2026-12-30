@@ -4,6 +4,8 @@
 
 🌱 vegan
 
+🍽 starter
+
 ## Ingredients
 
   - 2 onions

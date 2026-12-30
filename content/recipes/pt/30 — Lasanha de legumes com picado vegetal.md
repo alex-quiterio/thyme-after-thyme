@@ -4,6 +4,8 @@
 
 🌱 vegana
 
+🍽 prato principal
+
 ## **Ragù**
 
   - 2 c. de sopa de azeite

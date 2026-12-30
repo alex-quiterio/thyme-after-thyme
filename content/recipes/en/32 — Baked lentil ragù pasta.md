@@ -6,6 +6,8 @@
 
 🌱 vegetarian
 
+🍽 main
+
 ## Ingredients
 
   - 150 g dry brown or green lentils, or 1 can cooked lentils

@@ -11,6 +11,7 @@
     "subtitle": { "type": "string" },
     "time": { "type": "string", "description": "Estimated total time, from start to table: \"45 min\" or \"1 h 15 min\"." },
     "diet": { "enum": ["vegan", "vegetarian"], "description": "Shown as a label and used by the filters. Leave out if it is neither." },
+    "course": { "enum": ["starter", "soup", "main", "dessert", "drink", "sauce"], "description": "The part of the list the recipe appears in. \"starter\" includes sides and salads; \"sauce\" includes dips and basics." },
     "sections": {
       "type": "array",
       "minItems": 1,

@@ -4,6 +4,8 @@
 
 🌱 vegetariana
 
+🍽 dolce
+
 ## Ingredienti
 
   - 3 mele piccole oppure 2 grandi

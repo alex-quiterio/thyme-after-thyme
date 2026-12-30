@@ -4,6 +4,8 @@
 
 🌱 vegetariana
 
+🍽 prato principal
+
 ## **Ingredientes**
 
   - 500 g de espinafres

@@ -6,6 +6,8 @@
 
 🌱 vegetariana
 
+🍽 dolce
+
 ## Ingredienti
 
   - 2 tazze di zucchero

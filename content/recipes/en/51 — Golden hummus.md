@@ -6,6 +6,8 @@
 
 🌱 vegan
 
+🍽 sauce
+
 ## Ingredients
 
   - 200 g cooked chickpeas

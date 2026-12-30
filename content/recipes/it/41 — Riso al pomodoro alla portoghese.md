@@ -6,6 +6,8 @@
 
 🌱 vegana
 
+🍽 piatto principale
+
 ## Ingredienti
 
   - 3 cucchiai di olio d'oliva

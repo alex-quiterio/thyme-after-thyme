@@ -31,6 +31,7 @@ In English, Português and Italiano. Built phone-first for people with flour on 
 - **Tick off ingredients and steps** as you go. Your place is remembered, so a sleeping phone or a reload doesn't lose it.
 - **An estimated time on every recipe**, from start to table, on the list and on the recipe page.
 - **Vegan and vegetarian labels** on the list and on each recipe, with a filter for each (*Vegetarian* includes the vegan ones).
+- **Organised in sections**: starters and sides, soups, main courses, desserts, juices and smoothies, sauces and basics. The front page is a table of contents, and each section has its own page. Searching covers the whole book.
 - **Search by name or ingredient** (accent-insensitive), filter to recipes with timers, jump straight to *Ingredients* or *Method*.
 - **Share a recipe** with one button: it opens your phone's share sheet, or copies to the clipboard where there isn't one. Recipes from the book go as a link in the language you're reading; ones you imported go as full text.
 - **Bring your own recipes**: import JSON or Markdown, remove what you don't want, restore the defaults any time.
@@ -144,6 +145,8 @@ Recipes live in `content/recipes/{pt,en,it}/`, one file per recipe per language,
 
 🌱 vegan
 
+🍽 starter
+
 ## Ingredients
   - 2 slices sourdough
   - 2 ripe tomatoes
@@ -157,10 +160,12 @@ Each line under *Method* is a step, and "3 minutes" becomes a timer button. The 
 
 The `🌱 vegan` or `🌱 vegetarian` line sets the label and the filters (`Diet: vegan` works too). Leave it out when the recipe is neither. In the default book, a recipe counts as vegan when every animal ingredient in it is optional or has a plant-based alternative written next to it.
 
-A recipe can also be a `.json` file (sections of `ingredients`, `steps` and `text`, in the order you write them, with optional explicit `timers` on a step, and an optional `"time": "45 min"` and `"diet": "vegan"`). See [`content/recipe.example.json`](content/recipe.example.json) and [`content/recipe.schema.json`](content/recipe.schema.json); add `"$schema": "./recipe.schema.json"` for editor validation. Markdown and JSON can be mixed.
+The `🍽 starter` line puts the recipe under a course in the list: `starter` (also sides and salads), `soup`, `main`, `dessert`, `drink` or `sauce` (also dips and basics), or the same in Portuguese or Italian (`🍽 sobremesa`, `🍽 dolce`; `Course: soup` works too). Without it, the recipe goes in the last group, *Notes & more*.
+
+A recipe can also be a `.json` file (sections of `ingredients`, `steps` and `text`, in the order you write them, with optional explicit `timers` on a step, and an optional `"time": "45 min"` `"diet": "vegan"` and `"course": "starter"`). See [`content/recipe.example.json`](content/recipe.example.json) and [`content/recipe.schema.json`](content/recipe.schema.json); add `"$schema": "./recipe.schema.json"` for editor validation. Markdown and JSON can be mixed.
 
 - Files are validated at build time, with the exact place of any mistake.
-- `bun run recipes:check` fails if the languages differ in structure (total time, diet, sections, bullets, steps, timers), because step timers are matched by position.
+- `bun run recipes:check` fails if the languages differ in structure (total time, diet, course, sections, bullets, steps, timers), because step timers are matched by position.
 - Times are recognised in Portuguese, English and Italian ("5–7 minutos", "2–3 hours", "30 secondi").
 - Set `RECIPES_DIR=/path/to/folder` (containing `pt/`, `en/`, `it/`) to read recipes from anywhere.
 </details>
@@ -205,7 +210,7 @@ Create `tools/<name>/{domain,application,infrastructure,ui}`, add an alias in `t
 
 ## 🗺️ What's next
 
-The roadmap lives in [**GitHub Issues**](https://github.com/alex-quiterio/thyme-after-thyme/issues): cook mode, shopping lists, categories and favourites, a recipe editor, unit conversion, a meal planner, and more. Timers that survive reloads and reliable background alerts are already done.
+The roadmap lives in [**GitHub Issues**](https://github.com/alex-quiterio/thyme-after-thyme/issues): cook mode, shopping lists, favourites, a recipe editor, unit conversion, a meal planner, and more. Timers that survive reloads and reliable background alerts are already done.
 
 ## 🙋 Feedback
 

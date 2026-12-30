@@ -4,6 +4,8 @@
 
 ⏱ 45 min
 
+🍽 prato principal
+
 ## **Ingredientes**
 
   - 1 c. de sopa de azeite

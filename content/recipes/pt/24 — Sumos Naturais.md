@@ -2,6 +2,8 @@
 
 🌱 vegana
 
+🍽 bebida
+
 **Sumo Amarelo**
 
   - 1 folha pequena de couve coração (sem talos)

@@ -4,6 +4,8 @@
 
 🌱 vegan
 
+🍽 main
+
 ## Ragù
 
   - 2 tbsp olive oil

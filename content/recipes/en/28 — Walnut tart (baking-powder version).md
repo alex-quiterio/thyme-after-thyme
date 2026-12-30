@@ -4,6 +4,8 @@
 
 🌱 vegetarian
 
+🍽 dessert
+
 ## Pastry
 
   - 150 g margarine

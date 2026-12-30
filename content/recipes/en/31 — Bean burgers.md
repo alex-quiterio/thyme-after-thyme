@@ -4,6 +4,8 @@
 
 🌱 vegan
 
+🍽 main
+
 ## Ingredients
 
   - 400 g cooked red kidney beans or black beans, drained

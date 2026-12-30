@@ -6,6 +6,8 @@
 
 🌱 vegana
 
+🍽 piatto principale
+
 ## Ingredienti
 
   - 300 g di pane di mais (broa) o pane casereccio raffermo

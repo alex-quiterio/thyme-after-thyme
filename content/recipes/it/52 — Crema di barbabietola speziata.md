@@ -6,6 +6,8 @@
 
 🌱 vegana
 
+🍽 salsa
+
 ## Ingredienti
 
   - 350 g di barbabietola, cotta o cruda, sbucciata

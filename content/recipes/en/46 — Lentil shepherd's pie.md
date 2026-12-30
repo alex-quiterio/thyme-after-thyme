@@ -6,6 +6,8 @@
 
 🌱 vegan
 
+🍽 main
+
 ## Mash
 
   - 1 kg potatoes

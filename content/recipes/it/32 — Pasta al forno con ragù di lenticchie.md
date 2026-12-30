@@ -6,6 +6,8 @@
 
 🌱 vegetariana
 
+🍽 piatto principale
+
 ## Ingredienti
 
   - 150 g di lenticchie marroni o verdi secche, oppure 1 barattolo di lenticchie cotte

@@ -6,6 +6,8 @@
 
 🌱 vegana
 
+🍽 sopa
+
 ## **Ingredientes**
 
   - 600 g de batata farinhenta

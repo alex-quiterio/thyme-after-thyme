@@ -4,6 +4,8 @@
 
 🌱 vegetarian
 
+🍽 sauce
+
 ## Ingredients
 
   - 250 g plain flour

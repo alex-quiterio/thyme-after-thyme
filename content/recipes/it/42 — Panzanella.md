@@ -6,6 +6,8 @@
 
 🌱 vegana
 
+🍽 antipasto
+
 ## Ingredienti
 
   - 300 g di pane casereccio raffermo

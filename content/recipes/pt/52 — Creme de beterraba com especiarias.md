@@ -6,6 +6,8 @@
 
 🌱 vegana
 
+🍽 molho
+
 ## **Ingredientes**
 
   - 350 g de beterraba, cozida ou crua, descascada

@@ -2,6 +2,8 @@
 
 🌱 vegan
 
+🍽 drink
+
 **Yellow Juice**
 
   - 1 small collard green leaf (no stalks)

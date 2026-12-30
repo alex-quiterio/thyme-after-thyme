@@ -6,6 +6,8 @@
 
 🌱 vegana
 
+🍽 piatto principale
+
 ## Scegli
 
   - patate

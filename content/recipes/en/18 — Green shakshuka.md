@@ -4,6 +4,8 @@
 
 🌱 vegetarian
 
+🍽 main
+
 ## Ingredients
 
   - 1 onion

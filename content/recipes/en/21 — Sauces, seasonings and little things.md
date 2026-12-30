@@ -2,6 +2,8 @@
 
 🌱 vegetarian
 
+🍽 sauce
+
 ## Lemon tahini
 
   - 3 tbsp tahini

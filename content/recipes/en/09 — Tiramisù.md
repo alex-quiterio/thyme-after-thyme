@@ -4,6 +4,8 @@
 
 🌱 vegetarian
 
+🍽 dessert
+
 ## Ingredients
 
   - 3 whole eggs

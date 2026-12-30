@@ -6,6 +6,8 @@
 
 🌱 vegana
 
+🍽 dolce
+
 ## Ingredienti secchi
 
   - 2 tazze (circa 250 g) di farina

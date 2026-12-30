@@ -6,6 +6,8 @@
 
 🌱 vegan
 
+🍽 main
+
 ## Ingredients
 
   - 300 g rice

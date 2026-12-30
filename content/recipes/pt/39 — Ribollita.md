@@ -6,6 +6,8 @@
 
 🌱 vegana
 
+🍽 sopa
+
 ## **Ingredientes**
 
   - 3 c. de sopa de azeite

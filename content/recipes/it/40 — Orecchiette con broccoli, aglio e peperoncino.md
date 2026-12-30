@@ -4,6 +4,8 @@
 
 🌱 vegana
 
+🍽 piatto principale
+
 ## Ingredienti
 
   - 320 g di orecchiette

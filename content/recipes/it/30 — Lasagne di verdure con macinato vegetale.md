@@ -4,6 +4,8 @@
 
 🌱 vegana
 
+🍽 piatto principale
+
 ## Ragù
 
   - 2 cucchiai di olio d'oliva

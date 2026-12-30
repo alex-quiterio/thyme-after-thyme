@@ -6,6 +6,8 @@
 
 🌱 vegana
 
+🍽 zuppa
+
 ## Ingredienti
 
   - 600 g di patate farinose

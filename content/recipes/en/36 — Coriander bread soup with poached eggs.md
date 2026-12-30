@@ -6,6 +6,8 @@
 
 🌱 vegetarian
 
+🍽 soup
+
 ## Ingredients
 
   - 4 cloves garlic

@@ -1,5 +1,6 @@
 import { isScalable } from "@shared/ingredientLine";
 import { fold } from "@shared/text";
+import { parseCourse, type Course } from "./course";
 import { parseDiet, type Diet } from "./diet";
 import { findDurations, parseTotalMinutes, type Duration } from "./duration";
 
@@ -22,6 +23,8 @@ export type Recipe = {
   totalMinutes: number | null;
   /** The "🌱 vegan" or "🌱 vegetarian" line under the title. Null when the recipe doesn't say. */
   diet: Diet | null;
+  /** The "🍽 soup" line under the title. Null when the recipe doesn't say. */
+  course: Course | null;
   sections: Section[];
   /** "recipe" has a method section; everything else is a "note" (intro, sauces, essays). */
   kind: "recipe" | "note";
@@ -51,6 +54,9 @@ const TOTAL_TIME = /^(?:⏱\uFE0F?|(?:time|tempo)\s*:)\s*(.+)$/i;
 // the diet, in the same place: "🌱 vegan" (or "Diet: vegetarian", "Dieta: vegana")
 const DIET = /^(?:🌱\uFE0F?|(?:diet|dieta)\s*:)\s*(.+)$/iu;
 
+// the course, in the same place: "🍽 soup" (or "Course: dessert", "Categoria: sobremesa", "Portata: dolce")
+const COURSE = /^(?:🍽\uFE0F?|(?:course|categoria|portata)\s*:)\s*(.+)$/iu;
+
 const nextIsBullet = (lines: string[], from: number) => {
   for (let i = from + 1; i < lines.length; i++) {
     if (lines[i]!.trim()) return /^\s*[-*]\s+/.test(lines[i]!);
@@ -70,6 +76,7 @@ export function parseRecipe(name: string, markdown: string): Recipe {
   let subtitle: string | null = null;
   let totalMinutes: number | null = null;
   let diet: Diet | null = null;
+  let course: Course | null = null;
   let sawTitle = false;
 
   const open = (raw: string, level: number) => {
@@ -118,6 +125,13 @@ export function parseRecipe(name: string, markdown: string): Recipe {
       return;
     }
 
+    const courseLine = sections.length === 0 && course === null ? line.match(COURSE) : null;
+    const foundCourse = courseLine ? parseCourse(plain(courseLine[1]!)) : null;
+    if (foundCourse) {
+      course = foundCourse;
+      return;
+    }
+
     const boldOnly = line.match(/^\*\*([^*]+)\*\*$/);
     if (boldOnly && nextIsBullet(lines, i)) return open(heading(boldOnly[1]!), 2);
 
@@ -151,7 +165,7 @@ export function parseRecipe(name: string, markdown: string): Recipe {
     }
   });
 
-  return assemble({ name, number, title, subtitle, totalMinutes, diet, sections });
+  return assemble({ name, number, title, subtitle, totalMinutes, diet, course, sections });
 }
 
 /** Builds the final recipe from parsed parts. Shared by the markdown and JSON readers. */
@@ -162,9 +176,10 @@ export function assemble(parts: {
   subtitle: string | null;
   totalMinutes: number | null;
   diet: Diet | null;
+  course: Course | null;
   sections: Section[];
 }): Recipe {
-  const { name, number, title, subtitle, totalMinutes, diet, sections } = parts;
+  const { name, number, title, subtitle, totalMinutes, diet, course, sections } = parts;
   const blocks = sections.flatMap((s) => s.blocks);
   const bulletText = blocks.flatMap((b) => (b.kind === "bullets" ? b.items : []));
   // "Prep" sections hold instructions as bullets, not ingredients
@@ -179,6 +194,7 @@ export function assemble(parts: {
     subtitle,
     totalMinutes,
     diet,
+    course,
     sections,
     kind: sections.some((s) => s.method) ? "recipe" : "note",
     ingredients,

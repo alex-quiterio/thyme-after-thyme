@@ -6,6 +6,8 @@
 
 🌱 vegana
 
+🍽 prato principal
+
 ## **Ingredientes**
 
   - 1 abóbora-manteiga

@@ -4,6 +4,8 @@
 
 🌱 vegetariana
 
+🍽 prato principal
+
 ## **Massa dos crepes**
 
   - 1,5 chávenas de farinha

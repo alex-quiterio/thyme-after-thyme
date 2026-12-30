@@ -4,6 +4,8 @@
 
 🌱 vegana
 
+🍽 sopa
+
 ## **Método 1: Base Tradicional de Legumes**
 
 ### **Ingredientes**

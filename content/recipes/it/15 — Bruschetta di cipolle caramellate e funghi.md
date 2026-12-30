@@ -4,6 +4,8 @@
 
 🌱 vegana
 
+🍽 antipasto
+
 ## Ingredienti
 
   - 2 cipolle

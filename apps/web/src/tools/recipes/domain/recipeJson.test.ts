@@ -33,6 +33,12 @@ test("diet", () => {
   expect(() => parseRecipeJson("07 — Tarte", { ...json, diet: "keto" })).toThrow(/diet must be/);
 });
 
+test("course", () => {
+  expect(parseRecipeJson("07 — Tarte", json).course).toBeNull();
+  expect(parseRecipeJson("07 — Tarte", { ...json, course: "dessert" }).course).toBe("dessert");
+  expect(() => parseRecipeJson("07 — Tarte", { ...json, course: "brunch" })).toThrow(/course must be one of/);
+});
+
 describe("JSON recipes", () => {
   const r = parseRecipeJson("07 — Tarte de amêndoa", json);
 

@@ -6,6 +6,8 @@
 
 🌱 vegetariana
 
+🍽 prato principal
+
 ## **Ingredientes**
 
   - 150 g de lentilhas castanhas ou verdes secas, ou 1 lata de lentilhas cozidas

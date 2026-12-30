@@ -1,10 +1,12 @@
 import { useEffect, useRef, useState } from "react";
 import type { RecipeBook, RecipeShelf } from "@recipes/application/recipeBook";
+import { byCourse } from "@recipes/domain/course";
 import { suits, type Diet } from "@recipes/domain/diet";
 import { formatMinutes } from "@recipes/domain/duration";
 import { useLocale, useMessages } from "@shared/useLocale";
 import { rememberListScroll } from "./listScroll";
 import { messages } from "./messages";
+import { CONTENTS, sectionHref, type SectionId } from "./useRecipeRoute";
 
 const MAX_BYTES = 2_000_000;
 
@@ -19,7 +21,8 @@ const filters: Array<{ id: Filter; matches: (r: { timerCount: number; kind: stri
   { id: "notes", matches: (r) => r.kind === "note" },
 ];
 
-export function RecipeList({ book, shelf }: { book: RecipeBook; shelf: RecipeShelf }) {
+/** The contents page (a tile per section), or one section when `section` is given. Searching always covers the whole book. */
+export function RecipeList({ book, shelf, section }: { book: RecipeBook; shelf: RecipeShelf; section?: SectionId }) {
   const m = useMessages(messages);
   const locale = useLocale();
   const [query, setQuery] = useState("");
@@ -29,7 +32,12 @@ export function RecipeList({ book, shelf }: { book: RecipeBook; shelf: RecipeShe
   const picker = useRef<HTMLInputElement>(null);
   const footer = useRef<HTMLDetailsElement>(null);
   const active = filters.find((f) => f.id === filter) ?? filters[0]!;
-  const results = shelf.search(query).filter(active.matches);
+  const searching = query.trim() !== "";
+  const inSection = section !== undefined;
+  const scope = inSection && !searching ? shelf.recipes.filter((r) => r.course === section) : shelf.search(query);
+  const groups = byCourse(scope.filter(active.matches));
+  const contents = !inSection && !searching && filter === "all";
+  const nameOf = (course: SectionId) => (course ? m.courses[course] : m.noCourse);
   const filterText: Record<Filter, string> = { all: m.filterAll, vegetarian: m.filterVegetarian, vegan: m.filterVegan, timers: m.filterTimers, notes: m.filterNotes };
 
   // after an import the result is at the bottom of a long list: bring it into view
@@ -57,12 +65,19 @@ export function RecipeList({ book, shelf }: { book: RecipeBook; shelf: RecipeShe
 
   return (
     <>
-      <section className="cover" aria-label={m.coverLabel}>
-        <div className="cover__label">
-          <h2 className="cover__title">{shelf.title}</h2>
-          {shelf.tagline && <p className="cover__tagline">{shelf.tagline}</p>}
-        </div>
-      </section>
+      {inSection ? (
+        <header className="section-head">
+          <a className="back" href={CONTENTS}>{m.back}</a>
+          <h2 className="section-head__title">{nameOf(section)}</h2>
+        </header>
+      ) : (
+        <section className="cover" aria-label={m.coverLabel}>
+          <div className="cover__label">
+            <h2 className="cover__title">{shelf.title}</h2>
+            {shelf.tagline && <p className="cover__tagline">{shelf.tagline}</p>}
+          </div>
+        </section>
+      )}
 
       <div className="finder">
         <label className="visually-hidden" htmlFor="recipe-search">{m.searchLabel}</label>
@@ -80,80 +95,101 @@ export function RecipeList({ book, shelf }: { book: RecipeBook; shelf: RecipeShe
       </div>
 
       <div className="filters" role="group" aria-label={m.filterLabel}>
-        {filters.map((f) => (
+        {filters.filter((f) => f.id === filter || scope.some(f.matches)).map((f) => (
           <button
             key={f.id}
             className="filter-chip"
             aria-pressed={filter === f.id}
             onClick={() => setFilter(f.id)}
           >
-            {filterText[f.id]} <small>{shelf.recipes.filter(f.matches).length}</small>
+            {filterText[f.id]} <small>{scope.filter(f.matches).length}</small>
           </button>
         ))}
       </div>
 
-      {results.length === 0 ? (
+      {groups.length === 0 ? (
         <p className="empty">{query.trim() ? m.noMatch(query) : m.nothingHere}</p>
+      ) : contents ? (
+        <nav aria-label={m.courseLabel}>
+          <ul className="index">
+            {groups.map((g) => (
+              <li key={g.course ?? "none"}>
+                <a className="index-card section-card" href={sectionHref(g.course)} onClick={rememberListScroll}>
+                  <span className="index-card__title">{nameOf(g.course)}</span>
+                  <span className="index-card__sub">{g.items.slice(0, 3).map((r) => r.title).join(" · ")}{g.items.length > 3 && "…"}</span>
+                  <span className="index-card__meta">{m.recipeCount(g.items.length)}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
       ) : (
-        <ul className="index">
-          {results.map((r, i) => (
-            <li key={r.id}>
-              <a className="index-card" href={`#/recipes/${r.id}`} onClick={rememberListScroll} style={{ ["--tilt" as string]: `${i % 2 === 0 ? -0.8 : 0.8}deg` }}>
-                <span className="index-card__no">{r.number !== null ? String(r.number).padStart(2, "0") : "★"}</span>
-                <span className="index-card__title">{r.title}</span>
-                {r.subtitle && <span className="index-card__sub">{r.subtitle}</span>}
-                {r.diet && <span className="diet"><span aria-hidden="true">🌱</span> {m.diet[r.diet]}</span>}
-                <span className="index-card__meta">
-                  {r.kind === "note" ? m.notes : m.recipe}
-                  {r.totalMinutes !== null && <> · {m.about(formatMinutes(r.totalMinutes))}</>}
-                  {r.timerCount > 0 && <> · <span aria-hidden="true">⏱</span> {m.timers(r.timerCount)}</>}
-                  {shelf.origin(r.id) === "imported" && <> · {m.yours}</>}
-                </span>
-              </a>
-            </li>
-          ))}
-        </ul>
+        groups.map((g) => (
+          <section key={g.course ?? "none"} className="course" aria-labelledby={`course-${g.course ?? "none"}`}>
+            <h3 className={inSection && !searching ? "visually-hidden" : "course__title"} id={`course-${g.course ?? "none"}`}>{nameOf(g.course)}</h3>
+            <ul className="index">
+              {g.items.map((r, i) => (
+                <li key={r.id}>
+                  <a className="index-card" href={`#/recipes/${r.id}`} onClick={rememberListScroll} style={{ ["--tilt" as string]: `${i % 2 === 0 ? -0.8 : 0.8}deg` }}>
+                    <span className="index-card__no">{r.number !== null ? String(r.number).padStart(2, "0") : "★"}</span>
+                    <span className="index-card__title">{r.title}</span>
+                    {r.subtitle && <span className="index-card__sub">{r.subtitle}</span>}
+                    {r.diet && <span className="diet"><span aria-hidden="true">🌱</span> {m.diet[r.diet]}</span>}
+                    <span className="index-card__meta">
+                      {r.kind === "note" ? m.notes : m.recipe}
+                      {r.totalMinutes !== null && <> · {m.about(formatMinutes(r.totalMinutes))}</>}
+                      {r.timerCount > 0 && <> · <span aria-hidden="true">⏱</span> {m.timers(r.timerCount)}</>}
+                      {shelf.origin(r.id) === "imported" && <> · {m.yours}</>}
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))
       )}
-      <details
-        ref={footer}
-        className="library"
-        open={open}
-        onToggle={(e) => setOpen(e.currentTarget.open)}
-      >
-        <summary>{m.manage}</summary>
-        <div className="library__body">
-          <div className="library-tools">
-            <input
-              ref={picker}
-              className="visually-hidden"
-              id="recipe-import"
-              type="file"
-              accept=".json,.md,.markdown,application/json,text/markdown"
-              multiple
-              onChange={(e) => void importFiles(e.target.files)}
-            />
-            <label className="btn btn--sage" htmlFor="recipe-import" title={m.importHint}>
-              {m.importButton}
-            </label>
-            {book.hasRemovedDefaults() && (
-              <button className="btn btn--butter" onClick={() => book.restoreDefaults()}>{m.restore}</button>
-            )}
-            <p className="library-tools__hint">{m.importHint}</p>
-          </div>
-          {notice && (
-            <div className={`notice${notice.errors.length ? " notice--problem" : ""}`} role="status">
-              <p className="notice__summary">{m.importResult(notice.added, notice.unchanged)}</p>
-              {notice.errors.length > 0 && (
-                <>
-                  <p className="notice__title">{m.importProblems}</p>
-                  <ul>{notice.errors.map((e, i) => <li key={i}>{e}</li>)}</ul>
-                </>
+      {!inSection && (
+        <details
+          ref={footer}
+          className="library"
+          open={open}
+          onToggle={(e) => setOpen(e.currentTarget.open)}
+        >
+          <summary>{m.manage}</summary>
+          <div className="library__body">
+            <div className="library-tools">
+              <input
+                ref={picker}
+                className="visually-hidden"
+                id="recipe-import"
+                type="file"
+                accept=".json,.md,.markdown,application/json,text/markdown"
+                multiple
+                onChange={(e) => void importFiles(e.target.files)}
+              />
+              <label className="btn btn--sage" htmlFor="recipe-import" title={m.importHint}>
+                {m.importButton}
+              </label>
+              {book.hasRemovedDefaults() && (
+                <button className="btn btn--butter" onClick={() => book.restoreDefaults()}>{m.restore}</button>
               )}
-              <button className="notice__close" onClick={() => setNotice(null)} aria-label={m.dismiss}>✕</button>
+              <p className="library-tools__hint">{m.importHint}</p>
             </div>
+            {notice && (
+              <div className={`notice${notice.errors.length ? " notice--problem" : ""}`} role="status">
+                <p className="notice__summary">{m.importResult(notice.added, notice.unchanged)}</p>
+                {notice.errors.length > 0 && (
+                  <>
+                    <p className="notice__title">{m.importProblems}</p>
+                    <ul>{notice.errors.map((e, i) => <li key={i}>{e}</li>)}</ul>
+                  </>
+                )}
+                <button className="notice__close" onClick={() => setNotice(null)} aria-label={m.dismiss}>✕</button>
+              </div>
+        )}
+          </div>
+        </details>
       )}
-        </div>
-      </details>
     </>
   );
 }

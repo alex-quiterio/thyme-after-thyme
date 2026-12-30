@@ -4,6 +4,8 @@
 
 🌱 vegan
 
+🍽 sauce
+
 ## Ingredients
 
   - 1 litre milk or unsweetened plant-based drink

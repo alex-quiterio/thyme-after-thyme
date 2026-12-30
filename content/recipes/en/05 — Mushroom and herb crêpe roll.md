@@ -4,6 +4,8 @@
 
 🌱 vegetarian
 
+🍽 main
+
 ## Crêpe batter
 
   - 1.5 cups flour

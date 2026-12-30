@@ -4,6 +4,8 @@
 
 🌱 vegetariana
 
+🍽 prato principal
+
 ## **Base**
 
   - 200 g de farinha branca

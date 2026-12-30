@@ -6,6 +6,8 @@
 
 🌱 vegetariana
 
+🍽 sopa
+
 ## **Ingredientes**
 
   - 4 dentes de alho

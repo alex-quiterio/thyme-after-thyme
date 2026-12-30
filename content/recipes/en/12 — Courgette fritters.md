@@ -4,6 +4,8 @@
 
 🌱 vegetarian
 
+🍽 starter
+
 ## Ingredients
 
   - 2 courgettes

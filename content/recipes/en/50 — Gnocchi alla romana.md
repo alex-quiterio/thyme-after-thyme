@@ -6,6 +6,8 @@
 
 🌱 vegan
 
+🍽 main
+
 ## Ingredients
 
   - 1 litre soy milk

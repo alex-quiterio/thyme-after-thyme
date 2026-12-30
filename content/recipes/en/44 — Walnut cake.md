@@ -6,6 +6,8 @@
 
 🌱 vegetarian
 
+🍽 dessert
+
 ## Ingredients
 
   - 2 cups sugar

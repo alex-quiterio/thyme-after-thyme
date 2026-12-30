@@ -6,6 +6,8 @@
 
 🌱 vegan
 
+🍽 starter
+
 ## Ingredients
 
   - 2 tbsp olive oil

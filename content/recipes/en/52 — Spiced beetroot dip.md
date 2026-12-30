@@ -6,6 +6,8 @@
 
 🌱 vegan
 
+🍽 sauce
+
 ## Ingredients
 
   - 350 g beetroot, cooked or raw, peeled

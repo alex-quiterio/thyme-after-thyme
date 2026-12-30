@@ -30,9 +30,12 @@ function makeShelf(collection: RecipeCollection, entries: Array<{ recipe: Recipe
     find: (id: string) => recipes.find((r) => r.id === id),
     search: (query: string) => recipes.filter((r) => matchesQuery(r, query)),
     origin: (id: string): Origin => origins.get(id) ?? "default",
+    /** The recipes before and after this one in its section. */
     neighbours(id: string): { previous: Recipe | null; next: Recipe | null } {
-      const i = recipes.findIndex((r) => r.id === id);
-      return { previous: recipes[i - 1] ?? null, next: recipes[i + 1] ?? null };
+      const course = recipes.find((r) => r.id === id)?.course ?? null;
+      const section = recipes.filter((r) => r.course === course);
+      const i = section.findIndex((r) => r.id === id);
+      return { previous: section[i - 1] ?? null, next: section[i + 1] ?? null };
     },
   };
 }
